@@ -1,0 +1,56 @@
+import {
+  Briefcase,
+  Building2,
+  Calendar,
+  ChartColumn,
+  CircleCheck,
+  Coins,
+  Compass,
+  FileText,
+  Globe,
+  GraduationCap,
+  Handshake,
+  HeartPulse,
+  Landmark,
+  Layers,
+  Mail,
+  MapPin,
+  Phone,
+  ShieldCheck,
+  Sprout,
+  Star,
+  TrendingUp,
+  Users,
+  type LucideIcon,
+  type LucideProps,
+} from "lucide-react";
+
+// The same names as ICONS in backend/cms/blocks.py.
+const icons: Record<string, LucideIcon> = {
+  "shield-check": ShieldCheck,
+  layers: Layers,
+  briefcase: Briefcase,
+  "trending-up": TrendingUp,
+  landmark: Landmark,
+  "building-2": Building2,
+  "graduation-cap": GraduationCap,
+  "heart-pulse": HeartPulse,
+  globe: Globe,
+  "circle-check": CircleCheck,
+  "chart-column": ChartColumn,
+  compass: Compass,
+  users: Users,
+  phone: Phone,
+  mail: Mail,
+  "map-pin": MapPin,
+  "file-text": FileText,
+  coins: Coins,
+  sprout: Sprout,
+  calendar: Calendar,
+  handshake: Handshake,
+  star: Star,
+};
+export function BlockIcon({ name, ...props }: { name: string } & LucideProps) {
+  const Icon = icons[name] ?? ShieldCheck;
+  return <Icon aria-hidden="true" {...props} />;
+}

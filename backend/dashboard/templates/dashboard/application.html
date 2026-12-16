@@ -1,0 +1,18 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}{{ item.name }}{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'dashboard:applications' %}?job={{ item.job_id }}">{% icon "arrow-left" 17 %}Applications</a>
+<header class="page-head"><div><h1>{{ item.name }}</h1><p>Applied for {{ item.job }} on {{ item.created_at|date:"j F Y, H:i" }}</p></div></header>
+<form method="post" class="edit-form applicant" data-guard>{% csrf_token %}
+  <div class="edit-main sheet">
+    <a class="cv" href="{% url 'dashboard:application-cv' item.pk %}">{% icon "file-user" 30 %}<span><b>Download CV</b>{{ item.cv_type }} file</span>{% icon "download" 20 %}</a>
+    <dl><dt>Email</dt><dd><a href="mailto:{{ item.email }}">{{ item.email }}</a></dd><dt>Phone</dt><dd><a href="tel:{{ item.phone|cut:' ' }}">{{ item.phone }}</a></dd>{% if item.town %}<dt>Town</dt><dd>{{ item.town }}</dd>{% endif %}{% if item.current_role %}<dt>Current role</dt><dd>{{ item.current_role }}</dd>{% endif %}<dt>Permission</dt><dd>Agreed to be considered on {{ item.consent_at|date:"j F Y" }}</dd></dl>
+    <div><h2>Why this role</h2>{% if item.letter %}<div class="letter">{{ item.letter|linebreaks }}</div>{% else %}<p class="muted">They didn't write a message.</p>{% endif %}</div>
+    <div><h2>Write to {{ item.name }}</h2><p class="muted">Opens a ready-written message in your email app. Check it before you send it.</p></div>
+    <div class="mail-links">{% for label, subject, body in emails %}<a class="button quiet" href="mailto:{{ item.email }}?subject={{ subject|urlencode:'' }}&amp;body={{ body|urlencode:'' }}">{% icon "mail" 17 %}{{ label }}</a>{% endfor %}</div>
+    {% if others %}<div><h2>Other applications from this person</h2><ul class="log">{% for o in others %}<li><a href="{% url 'dashboard:application' o.pk %}">{{ o.job }}</a><span class="muted">{{ o.get_stage_display }}, {{ o.created_at|date:"j M Y" }}</span></li>{% endfor %}</ul></div>{% endif %}
+  </div>
+  <div class="edit-side sheet">{% for field in form %}{% include "dashboard/_field.html" %}{% endfor %}</div>
+  <div class="savebar"><button class="button">Save</button><button class="button danger" form="delete" data-confirm="Delete this application and the CV? This can't be undone.">{% icon "trash-2" 17 %}Delete</button></div>
+</form><form id="delete" method="post" action="{% url 'dashboard:application-delete' item.pk %}">{% csrf_token %}</form>
+{% endblock %}

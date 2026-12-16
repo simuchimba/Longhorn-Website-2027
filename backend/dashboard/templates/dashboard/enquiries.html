@@ -1,0 +1,11 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}Enquiries{% endblock %}
+{% block content %}
+<header class="page-head"><div><h1>Enquiries</h1><p>Messages sent from the website.</p></div>
+  {% if items %}<div class="actions"><a class="button quiet" href="{% url 'dashboard:enquiry-export' %}?status={{ status }}&amp;q={{ query|urlencode }}">{% icon "download" 17 %}Download for Excel</a></div>{% endif %}</header>
+<nav class="tabs" aria-label="Filter by status">{% for value, label in tabs %}<a href="?status={{ value }}"{% if value == status %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+<form class="search" role="search">{% icon "search" 18 %}<input type="hidden" name="status" value="{{ status }}"><input type="search" name="q" value="{{ query }}" placeholder="Search names and messages" aria-label="Search enquiries"></form>
+{% if items %}<ul class="sheet enquiries">{% for e in items %}<li class="{{ e.status }}"><a class="row-link" href="{% url 'dashboard:enquiry' e.pk %}"><span class="row-text"><b>{{ e.name }}{% if e.topic %}<i>{{ e.topic }}</i>{% endif %}</b><span>{{ e.message|truncatechars:170 }}</span></span></a>
+  <span class="badge {% if e.status == 'new' %}bad{% elif e.status == 'open' %}wait{% else %}quiet{% endif %}">{{ e.get_status_display }}</span><time datetime="{{ e.created_at|date:'c' }}">{{ e.created_at|date:"j M, H:i" }}</time></li>{% endfor %}</ul>
+{% else %}<div class="empty sheet"><p>{% if status or query %}<b>No enquiries match.</b>{% else %}<b>No enquiries yet.</b> Messages from the Contact page will arrive here.{% endif %}</p></div>{% endif %}
+{% include "dashboard/_pager.html" %}{% endblock %}

@@ -1,0 +1,1 @@
+<span><b>{% if a.user %}{{ a.user.display_name }}{% else %}Someone{% endif %}</b> {{ a.action }} {% if a.url %}<a href="{{ a.url }}">{{ a.subject }}</a>{% else %}{{ a.subject }}{% endif %}</span><time datetime="{{ a.created_at|date:'c' }}">{{ a.created_at|timesince }} ago</time>

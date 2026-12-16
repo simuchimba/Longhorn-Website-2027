@@ -1,0 +1,9 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}Add page{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'dashboard:pages' %}">{% icon "arrow-left" 17 %}Pages</a>
+<header class="page-head"><div><h1>Add page</h1><p>It stays private until you publish it.</p></div></header>
+<form method="post" class="edit-form single">{% csrf_token %}{% if error %}<p class="form-error" role="alert">{{ error }}</p>{% endif %}
+<div class="edit-main sheet"><div class="field"><label for="name">Page name</label><input id="name" name="name" value="{{ name }}" maxlength="100" required autofocus></div>
+<div class="field"><label for="path">Web address <small>optional</small></label><input id="path" name="path" value="{{ path }}" placeholder="/careers" maxlength="120"><p class="help">Leave empty to create it from the name.</p></div></div>
+<div class="savebar"><button class="button">Create page</button><a class="button quiet" href="{% url 'dashboard:pages' %}">Cancel</a></div></form>{% endblock %}

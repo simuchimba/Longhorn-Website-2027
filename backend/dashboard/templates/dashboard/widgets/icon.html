@@ -1,0 +1,1 @@
+{% load ui %}<div class="icon-field" role="radiogroup" aria-label="Icon">{% for name in icons %}<label title="{{ name }}"><input type="radio" name="{{ widget.name }}" value="{{ name }}"{% if name == value %} checked{% endif %} aria-label="{{ name }}">{% icon name 20 %}</label>{% endfor %}</div>

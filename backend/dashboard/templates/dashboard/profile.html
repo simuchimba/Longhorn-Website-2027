@@ -1,0 +1,17 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}My profile{% endblock %}
+{% block content %}
+<header class="page-head"><div><h1>Settings</h1><p>Your own name, sign-in details and password.</p></div></header>
+{% include "dashboard/_tabs.html" %}
+<form method="post" class="edit-form single" data-guard>{% csrf_token %}<input type="hidden" name="form" value="details">
+  {% if details.errors %}<p class="form-error" role="alert">Some details need attention before this can be saved.</p>{% endif %}
+  <div class="edit-main sheet"><h2>Your details</h2><div class="pair">{% for field in details %}{% include "dashboard/_field.html" %}{% endfor %}</div>
+    <p class="muted">Your role is {{ user.get_role_display }}. Only an administrator can change roles.</p>
+    <div><button class="button">Save profile</button></div></div>
+</form>
+<form method="post" class="edit-form single spaced" id="password">{% csrf_token %}<input type="hidden" name="form" value="password"><input class="hidden" name="username" value="{{ user.username }}" autocomplete="username" readonly tabindex="-1" aria-hidden="true">
+  {% if secret.errors %}<p class="form-error" role="alert">Your password wasn't changed. Check the details below.</p>{% endif %}
+  <div class="edit-main sheet"><h2>Change your password</h2>{% for field in secret %}{% include "dashboard/_field.html" %}{% endfor %}
+    <div><button class="button">Change password</button></div></div>
+</form>
+{% endblock %}

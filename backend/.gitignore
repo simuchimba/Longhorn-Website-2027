@@ -1,0 +1,7 @@
+.env
+.venv/
+media/
+private/
+staticfiles/
+ADMIN-LOGIN.txt
+__pycache__/

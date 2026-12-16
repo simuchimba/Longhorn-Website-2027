@@ -1,0 +1,3 @@
+{% extends "dashboard/html.html" %}
+{% block title %}{{ page.name }}{% endblock %}{% block body_class %}builder-page{% endblock %}
+{% block body %}<div id="builder"><p class="loading">Opening {{ page.name }}</p></div>{{ config|json_script:"builder-config" }}<form id="delete-page" method="post" action="{% url 'dashboard:page-delete' page.pk %}">{% csrf_token %}</form>{% endblock %}

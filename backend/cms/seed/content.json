@@ -1,0 +1,361 @@
+{
+ "about": [
+  "Longhorn Associates is a Securities and Exchange Commission (SEC) and Pensions and Insurance Authority (PIA) licensed Investment Management Company, providing value-adding investment options for clients in Zambia and globally.",
+  "We are Zambian wholly-owned. Our flagship Retail Collective Investment Scheme (Unit Trust) houses professionally managed funds designed to help investors achieve their long-term financial objectives while benefiting from robust governance and regulatory oversight.",
+  "Our governance framework follows a tripartite structure comprising the Fund Manager, Trustee and Custodian, ensuring client assets remain segregated and protected at all times."
+ ],
+ "points": [
+  "SEC & PIA Licensed",
+  "LuSE Member",
+  "Zambian Wholly-Owned",
+  "Tripartite Governance Structure",
+  "Collective Investment Schemes",
+  "Stock Broking Services",
+  "Credit Services",
+  "Institutional Investment Management"
+ ],
+ "services": [
+  {
+   "title": "Pension Fund Management",
+   "slug": "pension-fund-management",
+   "subtitle": "PIA-regulated retirement security",
+   "description": "Our pension fund management service ensures your retirement savings are professionally managed under strict PIA regulatory oversight. We design bespoke pension solutions for individuals, SMEs, and large corporates — delivering competitive, long-term returns while safeguarding your future.",
+   "points": [
+    "PIA-licensed and regulated",
+    "Corporate and individual schemes",
+    "Risk-graded investment options",
+    "Regular actuarial reviews",
+    "Comprehensive member reporting",
+    "Flexible contribution structures"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/pension_fund_466x336.jpg"
+  },
+  {
+   "title": "Unit Trust Fund Management",
+   "slug": "unit-trust-fund-management",
+   "subtitle": "SEC-regulated collective investment schemes",
+   "description": "Our SEC-regulated Unit Trust pools investor funds into professionally managed portfolios, making diversified investing accessible to every Zambian. With contributions starting from just K100 per month, investors can participate in our Retail Collective Investment Scheme and build long-term wealth.",
+   "points": [
+    "SEC authorized and monitored",
+    "Multiple professionally managed funds",
+    "Start with as little as K100/month",
+    "Tripartite governance structure",
+    "Online portfolio tracking",
+    "No maximum investment limit"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/02_Unit_Trust_Fund_Management.jpg_466x336.jpg"
+  },
+  {
+   "title": "Credit",
+   "slug": "credit",
+   "subtitle": "Flexible financing solutions",
+   "description": "Access tailored credit solutions designed to meet your personal and business financing needs. Leveraging our deep understanding of Zambia’s financial landscape, we provide flexible and competitive funding options to support business growth, property acquisition, and short-term working capital requirements.",
+   "points": [
+    "Competitive interest rates",
+    "Flexible repayment terms",
+    "Personal and business credit",
+    "Quick turnaround on applications",
+    "Dedicated credit advisor",
+    "Transparent fee structure"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/03_Credit.jpg_466x336.jpg"
+  },
+  {
+   "title": "Securities & Stock Broking",
+   "slug": "securities-stock-broking",
+   "subtitle": "Trade on the Lusaka Securities Exchange",
+   "description": "Buy and sell equities listed on the Lusaka Securities Exchange (LuSE) with the support of our licensed stockbrokers. We provide market insights, research-driven investment guidance, and efficient trade execution to help you build, manage, and grow your investment portfolio with confidence.",
+   "points": [
+    "Licensed LuSE broker",
+    "Real-time market data and insights",
+    "Research-driven trade recommendations",
+    "Efficient order execution",
+    "Portfolio monitoring and reporting",
+    "Access to IPOs and rights issues"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/04_Securities_and_Stock_Brokering.jpg_466x336.jpg"
+  },
+  {
+   "title": "Consultancy & Advisory",
+   "slug": "consultancy-advisory",
+   "subtitle": "Expert financial guidance",
+   "description": "Our licensed advisors provide personalized, objective investment guidance — from portfolio structuring and market analysis to comprehensive financial planning. Whether you are a first-time investor or a seasoned professional, we give you the insight and strategies you need to make confident financial decisions.",
+   "points": [
+    "Licensed",
+    "independent advisors",
+    "Comprehensive financial needs analysis",
+    "Market research and commentary",
+    "Investment proposal and planning",
+    "Ongoing monitoring and review",
+    "Multi-asset class coverage"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/1971390b-bccd-4417-9112-4ba4c9375042_466x336.jpg"
+  },
+  {
+   "title": "Risk Management",
+   "slug": "risk-management",
+   "subtitle": "Protect and preserve your wealth",
+   "description": "We help identify, assess, and manage investment risks through robust, institutional-grade risk management frameworks. By monitoring market, credit, liquidity, and currency risks, we help protect your wealth and support more resilient long-term investment outcomes.",
+   "points": [
+    "Comprehensive risk assessment",
+    "Portfolio stress testing",
+    "Currency and market risk mitigation",
+    "Regulatory compliance oversight",
+    "Ongoing risk monitoring",
+    "Custom risk reporting"
+   ],
+   "image_url": "https://onboarding.quantwavesystems.com/media/service_pages/06_Risk_Management.jpg_466x336.jpg"
+  }
+ ],
+ "team": [
+  {
+   "name": "Chanda HJ Chileshe",
+   "designation": "CHAIRMAN",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/ChandaChileshe.jpg",
+   "bio": "Chanda is a seasoned lawyer and Managing Partner of Lloyd Jones & Collins with over 35 years experience in commercial and legal practice both locally and internationally. He holds a Bachelor of Arts – Joint Hons. in Law & Economics from the University of Keele as well as a Master of Laws Degree, LLM: Taxation, Insurance, Company Law from the University of London. He is a member of various professional bodies and has sat on various Boards including Finance Bank (Atlas Mara), Colgate Palmolive and the Revenue Appeals Tribunal, among others."
+  },
+  {
+   "name": "Namucana Musiwa",
+   "designation": "DIRECTOR",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/NamucanaMusiwa.jpg",
+   "bio": "Namucana is an entrepreneur with extensive experience in governance and talent acquisition. She is the founder and CEO of Career Prospects Limited, one of the leading recruitment agencies in Zambia. She has served and continues to serve on various Boards including the Zambia Qualification Authority, Zambia Institute of Human Resources Management, Professional Insurance Corporation and the University of Zambia Council, Bank of Zambia REMCO, Zambia National Building Society REMCO, among others. Namucana holds a Bachelor of Arts in Public Administration and Economics obtained from the University of Zambia."
+  },
+  {
+   "name": "Banji Gideon Moono",
+   "designation": "DIRECTOR, CFA",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/BanjiMoono2.jpg",
+   "bio": "Banji is a qualified and experienced Finance, Accounting, and Investment professional with extensive experience in Banking and Investments. He has served in senior management positions with various commercial banks including Finance Bank and most recently, the United Bank for Africa where he is currently serving as the Group Head-Investor Relations based in Nigeria. Banji is a qualified Chartered Management Accountant (CIMA) and holder of the prestigious CFA Charter. He holds a Diploma in Treasury Management and is also a fellow of the Zambia Institute of Chartered Accountants (ZICA)."
+  },
+  {
+   "name": "Pathias Paupila",
+   "designation": "DIRECTOR",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/Pathius.jpg",
+   "bio": "Pathias is a qualified and experienced Legal, Credit, Risk and Compliance professional with extensive exposure to managing complex risk processes gained in several institutions for over 18 years. He possesses extensive experience in the allocation of capital to Small and Medium Enterprises (SMEs). Pathias also Chairs the Risk and Compliance Committee of Longhorn Associates Limited. He holds a Master of Science degree in Risk Management, a Bachelor of Laws degree and a Bachelor of Business Administration degree."
+  },
+  {
+   "name": "Andrew John Kangwa",
+   "designation": "INVESTMENT COMMITTEE MEMBER",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/Andrew.jpg",
+   "bio": "Andrew is an experienced finance professional and entrepreneur. Having spent several years working in the Finance division of mining group, First Quantum Mining Plc, he set up private enterprises focused on diversified sectors. Among other qualifications, he holds a Master of Business Administration (MBA)."
+  },
+  {
+   "name": "Dionysius Makunka",
+   "designation": "CEO, CFA",
+   "group": "Board of Directors",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/DionysiusMakunka.jpg",
+   "bio": "Dionysius is a qualified and experienced Economics and Finance professional with over twenty (20) years of practice with various institutions. He spent about twenty years at the Bank of Zambia where he served in senior management positions prior to going into private practice. \r\n\r\nHe has also been involved in lecturing at the University of Zambia (Derivatives), ZIBFS (Investment Analysis & Portfolio Management) and the University of Lusaka (Risk Management). \r\n\r\nDionysius is a Chartered Accountant (ACCA) and holds the prestigious CFA Charter. \r\nHe also holds the Bachelor of Accountancy degree from the Copperbelt University as well as a Master of Science in Finance & Economics from Manchester University, UK."
+  },
+  {
+   "name": "Dionysius Makunka",
+   "designation": "CEO, CFA",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/DionysiusMakunka_xtDSIpC.jpg",
+   "bio": "Dionysius is a qualified and experienced Economics and Finance professional with over twenty (20) years of practice with various institutions. He spent about twenty years at the Bank of Zambia where he served in senior management positions prior to going into private practice. \r\n\r\nHe has also been involved in lecturing at the University of Zambia (Derivatives), ZIBFS (Investment Analysis & Portfolio Management) and the University of Lusaka (Risk Management). \r\n\r\nDionysius is a Chartered Accountant (ACCA) and holds the prestigious CFA Charter. \r\nHe also holds the Bachelor of Accountancy degree from the Copperbelt University as well as a Master of Science in Finance & Economics from Manchester University, UK."
+  },
+  {
+   "name": "Brian Chintu",
+   "designation": "CHIEF INVESTMENTS OFFICER",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/BrianChilufyaChintu.jpg",
+   "bio": "Brian is a qualified and experienced Finance and Investments professional with experience in management of assorted investment portfolios including Pension Funds and Collective Investments. \r\n\r\nHe has specialized in Investments during his time with the Madison Group where he served in various portfolios in Finance and Investments. More recently he served as Commercial Services Director at Zambia Airports Corporation. \r\n\r\nHe comes with a wealth of experience with particular focus in Corporate Finance, Investments and Accounting."
+  },
+  {
+   "name": "Marlon Nsofu",
+   "designation": "CHIEF SYSTEMS & DATA ANALYTICS OFFICER (CSDAO)",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/leadership/MarlonNsofu.jpg",
+   "bio": "Marlon Nsofu is an investment professional and financial systems strategist with over 17 years of experience across institutional asset management, capital markets, and financial analytics.\r\n\r\nHe combines investment expertise with the design and development of technology- and data-driven systems that strengthen portfolio analytics, operations, reporting, and decision-making.\r\n\r\nHe holds a Bachelor of Science in Finance from the University of Maryland, College Park, USA, supported by certifications in computer science, software development, and data science."
+  },
+  {
+   "name": "Izukanji Nachiza Mwanza",
+   "designation": "CFO, ACCA",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/IzukanjiMwanza.jpg",
+   "bio": "Izukanji started her accounting career with AMO Chartered Accountants in 2011 where she worked as a Management Trainee. She later worked at various institutions in the Finance and Accounting role. \r\n\r\nPrior to her accounting career, she pursued a diploma in Chemical Engineering at the Copperbelt University. Izukanji is a Chartered Accountant and holder of the ACCA qualification. She is also a member of both ACCA and ZICA."
+  },
+  {
+   "name": "Lewis Mwale",
+   "designation": "CHIEF PARTNERSHIPS OFFICER",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/lewis.jpg",
+   "bio": "Lewis is a qualified Social Security Expert and Financial Advisor with over 7 years work experience in the Pensions Industry in Zambia. \r\n\r\nHe holds a Bachelor's Degree in Business Administration from the Copperbelt University and is currently pursuing a Master of Business Administration (MBA) - Finance. Prior to joining Longhorn, Lewis worked as a Financial Controller for Innscor Zambia Limited and as a Credit and Debt Analyst for Vision Fund Zambia."
+  },
+  {
+   "name": "Patrick Edward Zulu",
+   "designation": "CHIEF CREDIT OPERATIONS & FINTECH OFFICER",
+   "group": "Management",
+   "photo_url": "https://onboarding.quantwavesystems.com/media/leadership/Patrick.jpg",
+   "bio": "Patrick is a seasoned Certified Credit Professional and management specialist with a proven record of building and leading diverse teams. \r\n\r\nHe holds an MBA in Accounting and Finance from the University of Liverpool and a BA with a bias in Economics from the University of Zambia. \r\n\r\nWith more than 18 years of experience, Patrick has worked across credit risk, strategic planning, human resource management and change management at leading institutions including Bayport Financial Services and Micro Finance Zambia Limited."
+  }
+ ],
+ "facts": [
+  {
+   "name": "Longhorn Multi Asset Fund",
+   "min": "100.00",
+   "period": "6 Months",
+   "risk": "Moderate Risk",
+   "income": "Reinvested",
+   "valuation": "Daily",
+   "management_fee": "3.50",
+   "initial_fee": "0.00",
+   "withdrawal_fee": "0.00",
+   "early_withdrawal_fee": "5.00"
+  },
+  {
+   "name": "Longhorn Gratuity Fund",
+   "min": "100.00",
+   "period": "12 Months",
+   "risk": "Low Risk",
+   "income": "Reinvested",
+   "valuation": "Daily",
+   "management_fee": "2.85",
+   "initial_fee": "0.00",
+   "withdrawal_fee": "0.00",
+   "early_withdrawal_fee": "0.00"
+  },
+  {
+   "name": "Longhorn Fixed Income Fund",
+   "min": "100.00",
+   "period": "3 Months",
+   "risk": "Low Risk",
+   "income": "Reinvested",
+   "valuation": "Daily",
+   "management_fee": "3.50",
+   "initial_fee": "0.00",
+   "withdrawal_fee": "0.00",
+   "early_withdrawal_fee": "5.00"
+  },
+  {
+   "name": "Longhorn Equity Fund",
+   "min": "100.00",
+   "period": "12 Months",
+   "risk": "High Risk",
+   "income": "Reinvested",
+   "valuation": "Daily",
+   "management_fee": "3.50",
+   "initial_fee": "0.00",
+   "withdrawal_fee": "0.00",
+   "early_withdrawal_fee": "5.00"
+  },
+  {
+   "name": "Longhorn Education Fund",
+   "min": "100.00",
+   "period": "12 Months",
+   "risk": "Low Risk",
+   "income": "Reinvested",
+   "valuation": "Daily",
+   "management_fee": "3.50",
+   "initial_fee": "0.00",
+   "withdrawal_fee": "0.00",
+   "early_withdrawal_fee": "5.00"
+  }
+ ],
+ "faqs": [
+  {
+   "name": "Unit Trusts",
+   "faqs": [
+    {
+     "q": "What is a unit trust?",
+     "a": "A unit trust is a collective investment scheme where money from many investors is pooled together and invested by a professional fund manager in approved assets such as treasury bills, bonds, fixed deposits, equities, and other permitted investments."
+    },
+    {
+     "q": "How does a unit trust work?",
+     "a": "Investors buy units in a fund. The value of those units changes based on the performance of the fund’s underlying investments. Returns may come from interest, dividends, capital gains, or growth in the unit price."
+    },
+    {
+     "q": "Who manages the fund?",
+     "a": "The fund is managed by Longhorn Associates Limited as the fund manager, in line with the investment mandate and applicable regulatory requirements."
+    },
+    {
+     "q": "Who regulates the unit trust funds?",
+     "a": "The unit trust funds are regulated by the Securities and Exchange Commission."
+    }
+   ]
+  },
+  {
+   "name": "Investing",
+   "faqs": [
+    {
+     "q": "What is the minimum investment amount?",
+     "a": "The minimum investment amount depends on the specific fund. Each fund fact sheet shows the applicable minimum investment amount and minimum investment period."
+    },
+    {
+     "q": "Can I invest in more than one fund?",
+     "a": "Yes. An investor may invest in more than one fund depending on their investment objective, risk appetite, and investment horizon."
+    },
+    {
+     "q": "Can I make additional contributions?",
+     "a": "Yes. Investors may make additional contributions to their investment account, subject to the applicable fund rules and minimum top-up requirements where applicable."
+    },
+    {
+     "q": "Can I withdraw my money?",
+     "a": "Yes. Withdrawals are allowed subject to the fund’s terms, minimum investment period, liquidity rules, and any applicable withdrawal or early withdrawal fees."
+    }
+   ]
+  },
+  {
+   "name": "Risk and Returns",
+   "faqs": [
+    {
+     "q": "Are returns guaranteed?",
+     "a": "Returns are generally not guaranteed unless specifically stated in the fund terms. The value of investments may rise or fall depending on market conditions and the performance of the underlying assets."
+    },
+    {
+     "q": "What does risk profile mean?",
+     "a": "Risk profile describes the level of investment risk associated with a fund. A low-risk fund focuses more on capital preservation, while a high-risk fund may have greater return potential but higher volatility."
+    },
+    {
+     "q": "What assets do the funds invest in?",
+     "a": "Funds may invest in asset types such as listed stocks, unlisted stocks, fixed term deposits, GRZ bonds, GRZ treasury bills, commercial paper, and corporate bonds, depending on the fund mandate."
+    }
+   ]
+  },
+  {
+   "name": "Accounts and Payments",
+   "faqs": [
+    {
+     "q": "Which bank account should I use for deposits?",
+     "a": "Use the official collection account listed under the relevant fund fact sheet. Always confirm the fund name, bank, branch, sort code, account name, and bank account number before making a payment."
+    },
+    {
+     "q": "Can I deposit into any listed collection account?",
+     "a": "Yes, provided the account is listed as an active collection account for the specific fund you are investing in."
+    },
+    {
+     "q": "What should I do after making a deposit?",
+     "a": "After making a deposit, submit proof of payment through the required onboarding or client service channel so that the payment can be matched to your investment account."
+    }
+   ]
+  },
+  {
+   "name": "KYC and Onboarding",
+   "faqs": [
+    {
+     "q": "Why is KYC required?",
+     "a": "KYC is required to verify investor identity, comply with regulatory obligations, prevent fraud, and ensure that investment accounts are opened for legitimate clients."
+    },
+    {
+     "q": "What documents are required for onboarding?",
+     "a": "Required documents may include identification, proof of address, bank details, company documents for corporate clients, and any additional documents requested during the onboarding process."
+    },
+    {
+     "q": "Can minors invest?",
+     "a": "Yes, minors may invest through a parent, guardian, or legally authorized representative, depending on the applicable account opening requirements."
+    }
+   ]
+  },
+  {
+   "name": "Stock Broking",
+   "faqs": []
+  },
+  {
+   "name": "Credit Services",
+   "faqs": []
+  }
+ ]
+}

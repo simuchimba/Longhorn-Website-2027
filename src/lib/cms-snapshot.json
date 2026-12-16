@@ -1,0 +1,2157 @@
+{
+ "site": {
+  "tagline": "Rooted in Zambia. Invested in your future.",
+  "phone": "+260 211 25 25 40",
+  "email": "info@longhorn-associates.com",
+  "client_login_url": "https://longsmart.longhorn-associates.com/web/login",
+  "header_button_label": "Start investing",
+  "header_button_link": "/portal",
+  "footer_eyebrow": "LET’S LOOK FORWARD",
+  "footer_heading": "Your next chapter.\nOur shared ambition.",
+  "footer_button_label": "Talk to our team",
+  "footer_button_link": "/contact",
+  "footer_about": "A Zambian investment partner.\nA world of possibilities.",
+  "regulator_note": "Regulated by SEC & PIA Zambia",
+  "risk_note": "Investments carry risk. Past performance is not a guarantee of future returns. Please review the relevant fund terms before investing.",
+  "facebook": "",
+  "linkedin": "",
+  "x": "",
+  "whatsapp": "",
+  "logo": null,
+  "announcement": null,
+  "assistant": {
+   "greeting": "Hello. What would you like to know?",
+   "intro": "Ask about funds, fees, opening an account or finding a branch.",
+   "suggestions": [
+    "Which funds can I invest in?",
+    "How much do I need to start?",
+    "What documents do I need?",
+    "How do I withdraw my money?"
+   ]
+  },
+  "header": [
+   {
+    "label": "About us",
+    "link": "/about",
+    "children": [
+     {
+      "label": "Our story",
+      "link": "/about"
+     },
+     {
+      "label": "Our team",
+      "link": "/about/team"
+     },
+     {
+      "label": "Core values",
+      "link": "/about/core-values"
+     },
+     {
+      "label": "Governance",
+      "link": "/about/governance"
+     },
+     {
+      "label": "Careers",
+      "link": "/careers"
+     }
+    ]
+   },
+   {
+    "label": "Our solutions",
+    "link": "/products",
+    "children": [
+     {
+      "label": "Pension Fund Management",
+      "link": "/products/pension-fund-management"
+     },
+     {
+      "label": "Unit Trust Fund Management",
+      "link": "/products/unit-trust-fund-management"
+     },
+     {
+      "label": "Credit",
+      "link": "/products/credit"
+     },
+     {
+      "label": "Securities & Stock Broking",
+      "link": "/products/securities-stock-broking"
+     },
+     {
+      "label": "Consultancy & Advisory",
+      "link": "/products/consultancy-advisory"
+     },
+     {
+      "label": "Risk Management",
+      "link": "/products/risk-management"
+     }
+    ]
+   },
+   {
+    "label": "Investing with us",
+    "link": "/investing-with-us",
+    "children": [
+     {
+      "label": "Getting started",
+      "link": "/investing-with-us"
+     },
+     {
+      "label": "Compare funds",
+      "link": "/compare-funds"
+     },
+     {
+      "label": "Estimate your earnings",
+      "link": "/estimate-your-earnings"
+     },
+     {
+      "label": "Documents",
+      "link": "/documents"
+     }
+    ]
+   },
+   {
+    "label": "Insights",
+    "link": "/insights",
+    "children": []
+   },
+   {
+    "label": "Contact",
+    "link": "/contact",
+    "children": []
+   }
+  ],
+  "footer": [
+   {
+    "label": "Explore",
+    "link": "",
+    "children": [
+     {
+      "label": "About Longhorn",
+      "link": "/about"
+     },
+     {
+      "label": "Our solutions",
+      "link": "/products"
+     },
+     {
+      "label": "Insights & knowledge",
+      "link": "/insights"
+     },
+     {
+      "label": "Careers",
+      "link": "/careers"
+     }
+    ]
+   },
+   {
+    "label": "Invest with us",
+    "link": "",
+    "children": [
+     {
+      "label": "Getting started",
+      "link": "/investing-with-us"
+     },
+     {
+      "label": "Compare funds",
+      "link": "/compare-funds"
+     },
+     {
+      "label": "Investment calculator",
+      "link": "/estimate-your-earnings"
+     },
+     {
+      "label": "Documents",
+      "link": "/documents"
+     },
+     {
+      "label": "Client services",
+      "link": "/portal"
+     }
+    ]
+   }
+  ],
+  "funds": [
+   {
+    "name": "Equity Fund",
+    "slug": "equities"
+   },
+   {
+    "name": "Fixed Income Fund",
+    "slug": "fixed-income"
+   },
+   {
+    "name": "Listed Property Fund",
+    "slug": "property"
+   },
+   {
+    "name": "Multi Asset Fund",
+    "slug": "multi-asset"
+   },
+   {
+    "name": "Education Fund",
+    "slug": "education"
+   },
+   {
+    "name": "White Coat Fund",
+    "slug": "white-coat"
+   },
+   {
+    "name": "Gratuity Fund",
+    "slug": "gratuity"
+   }
+  ]
+ },
+ "pages": {
+  "/": {
+   "path": "/",
+   "name": "Home",
+   "show_intro": false,
+   "eyebrow": "",
+   "heading": "",
+   "intro": "",
+   "seo_title": "Invest in what comes next",
+   "seo_description": "A proudly Zambian investment partner. Discover professionally managed funds, pension solutions and expert financial guidance.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "33a3aa5e53",
+     "link": "/contact",
+     "text": "Big ambitions start with a trusted partner. We help you grow, protect and put your wealth to work — for the life you want to live.",
+     "type": "home_hero",
+     "image": null,
+     "caption": "ROOTED IN ZAMBIA. REACHING FURTHER.",
+     "eyebrow": "YOUR FUTURE. OUR COMMITMENT.",
+     "heading": "Invest in what\ncomes",
+     "card_line": "Small steps.",
+     "card_note": "A LONG-TERM PERSPECTIVE",
+     "highlight": "next.",
+     "image_note": "A BRIGHTER TOMORROW",
+     "link_label": "Let’s talk",
+     "proof_text": "Licensed & regulated by SEC and PIA Zambia",
+     "button_link": "/products",
+     "card_strong": "Lasting possibilities.",
+     "proof_title": "Confidence, built on trust.",
+     "button_label": "Explore our solutions"
+    },
+    {
+     "id": "394df2215b",
+     "type": "trust_strip",
+     "items": [
+      {
+       "icon": "globe",
+       "line": "Proudly Zambian.",
+       "strong": "Globally minded."
+      },
+      {
+       "icon": "shield-check",
+       "line": "SEC & PIA",
+       "strong": "Licensed and regulated"
+      },
+      {
+       "icon": "circle-check",
+       "line": "Your goals.",
+       "strong": "Our shared purpose."
+      },
+      {
+       "icon": "chart-column",
+       "line": "7 Unit Trust funds.",
+       "strong": "More ways to grow."
+      }
+     ]
+    },
+    {
+     "id": "610d9e8e81",
+     "link": "/products",
+     "text": "From your first investment to your next big milestone, find the right solution for every stage of life.",
+     "type": "solutions",
+     "compact": true,
+     "eyebrow": "BUILT AROUND YOUR AMBITIONS",
+     "heading": "Different goals.\nOne trusted partner.",
+     "link_label": "View all solutions",
+     "data": [
+      {
+       "title": "Pension Fund Management",
+       "slug": "pension-fund-management",
+       "subtitle": "PIA-regulated retirement security",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our pension fund management service ensures your retirement savings are professionally managed under strict PIA regulatory oversight. We design bespoke pension solutions for individuals, SMEs, and large corporates — delivering competitive, long-term returns while safeguarding your future."
+       ],
+       "points": [
+        "PIA-licensed and regulated",
+        "Corporate and individual schemes",
+        "Risk-graded investment options",
+        "Regular actuarial reviews",
+        "Comprehensive member reporting",
+        "Flexible contribution structures"
+       ],
+       "icon": "shield-check",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/pension_fund_466x336.jpg",
+        "alt": "Pension Fund Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Unit Trust Fund Management",
+       "slug": "unit-trust-fund-management",
+       "subtitle": "SEC-regulated collective investment schemes",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our SEC-regulated Unit Trust pools investor funds into professionally managed portfolios, making diversified investing accessible to every Zambian. With contributions starting from just K100 per month, investors can participate in our Retail Collective Investment Scheme and build long-term wealth."
+       ],
+       "points": [
+        "SEC authorized and monitored",
+        "Multiple professionally managed funds",
+        "Start with as little as K100/month",
+        "Tripartite governance structure",
+        "Online portfolio tracking",
+        "No maximum investment limit"
+       ],
+       "icon": "layers",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/02_Unit_Trust_Fund_Management.jpg_466x336.jpg",
+        "alt": "Unit Trust Fund Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": true
+      },
+      {
+       "title": "Credit",
+       "slug": "credit",
+       "subtitle": "Flexible financing solutions",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Access tailored credit solutions designed to meet your personal and business financing needs. Leveraging our deep understanding of Zambia’s financial landscape, we provide flexible and competitive funding options to support business growth, property acquisition, and short-term working capital requirements."
+       ],
+       "points": [
+        "Competitive interest rates",
+        "Flexible repayment terms",
+        "Personal and business credit",
+        "Quick turnaround on applications",
+        "Dedicated credit advisor",
+        "Transparent fee structure"
+       ],
+       "icon": "briefcase",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/03_Credit.jpg_466x336.jpg",
+        "alt": "Credit",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Securities & Stock Broking",
+       "slug": "securities-stock-broking",
+       "subtitle": "Trade on the Lusaka Securities Exchange",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Buy and sell equities listed on the Lusaka Securities Exchange (LuSE) with the support of our licensed stockbrokers. We provide market insights, research-driven investment guidance, and efficient trade execution to help you build, manage, and grow your investment portfolio with confidence."
+       ],
+       "points": [
+        "Licensed LuSE broker",
+        "Real-time market data and insights",
+        "Research-driven trade recommendations",
+        "Efficient order execution",
+        "Portfolio monitoring and reporting",
+        "Access to IPOs and rights issues"
+       ],
+       "icon": "trending-up",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/04_Securities_and_Stock_Brokering.jpg_466x336.jpg",
+        "alt": "Securities & Stock Broking",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Consultancy & Advisory",
+       "slug": "consultancy-advisory",
+       "subtitle": "Expert financial guidance",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our licensed advisors provide personalized, objective investment guidance — from portfolio structuring and market analysis to comprehensive financial planning. Whether you are a first-time investor or a seasoned professional, we give you the insight and strategies you need to make confident financial decisions."
+       ],
+       "points": [
+        "Licensed",
+        "independent advisors",
+        "Comprehensive financial needs analysis",
+        "Market research and commentary",
+        "Investment proposal and planning",
+        "Ongoing monitoring and review",
+        "Multi-asset class coverage"
+       ],
+       "icon": "landmark",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/1971390b-bccd-4417-9112-4ba4c9375042_466x336.jpg",
+        "alt": "Consultancy & Advisory",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Risk Management",
+       "slug": "risk-management",
+       "subtitle": "Protect and preserve your wealth",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "We help identify, assess, and manage investment risks through robust, institutional-grade risk management frameworks. By monitoring market, credit, liquidity, and currency risks, we help protect your wealth and support more resilient long-term investment outcomes."
+       ],
+       "points": [
+        "Comprehensive risk assessment",
+        "Portfolio stress testing",
+        "Currency and market risk mitigation",
+        "Regulatory compliance oversight",
+        "Ongoing risk monitoring",
+        "Custom risk reporting"
+       ],
+       "icon": "building-2",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/06_Risk_Management.jpg_466x336.jpg",
+        "alt": "Risk Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      }
+     ]
+    },
+    {
+     "id": "28c1354638",
+     "link": "/about",
+     "text": "We combine local understanding with a disciplined investment approach. A proudly Zambian partner, focused on what matters most: your future.",
+     "type": "stats_band",
+     "items": [
+      {
+       "label": "Years invested in Zambia’s future",
+       "value": "8",
+       "suffix": "+"
+      },
+      {
+       "label": "Investors on the journey with us",
+       "value": "9,000",
+       "suffix": "+"
+      }
+     ],
+     "eyebrow": "THE LONGHORN DIFFERENCE",
+     "heading": "Expertise that sees\nthe bigger picture.",
+     "link_label": "Get to know Longhorn"
+    },
+    {
+     "id": "d349538188",
+     "link": "/investing-with-us",
+     "text": "Explore the power of consistent investing with our earnings calculator. Your next chapter starts with a plan.",
+     "type": "guide",
+     "steps": [
+      "Choose what you’re investing for.",
+      "Find a fund that fits your journey.",
+      "Start small. Keep looking forward."
+     ],
+     "eyebrow": "MAKE YOUR FUTURE A LITTLE MORE TANGIBLE",
+     "heading": "What could your\ninvestment become?",
+     "link_label": "Your guide to getting started",
+     "button_link": "/estimate-your-earnings",
+     "button_label": "Estimate your earnings",
+     "card_heading": "A goal. A plan.\nA place to start."
+    }
+   ]
+  },
+  "/about": {
+   "path": "/about",
+   "name": "About us",
+   "show_intro": true,
+   "eyebrow": "ABOUT LONGHORN",
+   "heading": "Local roots. Lasting ambition.",
+   "intro": "A proudly Zambian investment partner, helping individuals and institutions look forward with confidence.",
+   "seo_title": "About us",
+   "seo_description": "Meet Longhorn Associates, a wholly Zambian-owned, SEC and PIA licensed investment management company.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "73a28380de",
+     "body": "<p>Longhorn Associates is a Securities and Exchange Commission (SEC) and Pensions and Insurance Authority (PIA) licensed Investment Management Company, providing value-adding investment options for clients in Zambia and globally.</p><p>We are Zambian wholly-owned. Our flagship Retail Collective Investment Scheme (Unit Trust) houses professionally managed funds designed to help investors achieve their long-term financial objectives while benefiting from robust governance and regulatory oversight.</p><p>Our governance framework follows a tripartite structure comprising the Fund Manager, Trustee and Custodian, ensuring client assets remain segregated and protected at all times.</p>",
+     "note": "",
+     "type": "text_panel",
+     "checks": [],
+     "heading": "Invested in your future.",
+     "new_tab": false,
+     "panel_body": "",
+     "panel_link": "/about/governance",
+     "button_link": "/about/team",
+     "button_label": "Meet our team",
+     "panel_checks": [
+      "SEC & PIA Licensed",
+      "LuSE Member",
+      "Zambian Wholly-Owned",
+      "Tripartite Governance Structure",
+      "Collective Investment Schemes",
+      "Stock Broking Services",
+      "Credit Services",
+      "Institutional Investment Management"
+     ],
+     "panel_heading": "Confidence starts with a strong foundation.",
+     "panel_link_label": "Our governance"
+    }
+   ]
+  },
+  "/about/core-values": {
+   "path": "/about/core-values",
+   "name": "Core values",
+   "show_intro": true,
+   "eyebrow": "OUR CORE VALUES",
+   "heading": "What we stand for.",
+   "intro": "Our values shape every decision, every relationship and every step of your investment journey.",
+   "seo_title": "Core values",
+   "seo_description": "Integrity, performance, community and excellence guide our work at Longhorn Associates.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "20cbf2f5cc",
+     "type": "cards",
+     "items": [
+      {
+       "icon": "shield-check",
+       "link": "",
+       "text": "Complete transparency in all we do.",
+       "title": "Integrity",
+       "link_label": ""
+      },
+      {
+       "icon": "trending-up",
+       "link": "",
+       "text": "Delivering superior, consistent returns.",
+       "title": "Performance",
+       "link_label": ""
+      },
+      {
+       "icon": "users",
+       "link": "",
+       "text": "Investing in Zambia’s collective prosperity.",
+       "title": "Community",
+       "link_label": ""
+      },
+      {
+       "icon": "star",
+       "link": "",
+       "text": "Highest professional standards in everything.",
+       "title": "Excellence",
+       "link_label": ""
+      }
+     ],
+     "eyebrow": "",
+     "heading": ""
+    }
+   ]
+  },
+  "/about/governance": {
+   "path": "/about/governance",
+   "name": "Governance",
+   "show_intro": true,
+   "eyebrow": "GOVERNANCE",
+   "heading": "Trust, by design.",
+   "intro": "A clear governance structure, independent oversight and regulatory accountability underpin our approach to managing your investments.",
+   "seo_title": "Governance",
+   "seo_description": "Learn about the regulatory oversight and tripartite governance of Longhorn Unit Trust funds.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "d728f5ef94",
+     "body": "<p>Our governance framework follows a tripartite structure comprising the Fund Manager, Trustee and Custodian, ensuring client assets remain segregated and protected.</p><h3>Fund Manager: Longhorn Associates</h3><p>Responsible for managing portfolios in line with their investment mandates.</p><h3>Trustee: AMG Global</h3><p>Provides independent oversight of the Unit Trust funds.</p><h3>Custodian: Stanbic Nominees</h3><p>Holds fund assets separately from the fund manager.</p>",
+     "note": "",
+     "type": "text_panel",
+     "checks": [],
+     "heading": "A stronger foundation.",
+     "new_tab": false,
+     "panel_body": "",
+     "panel_link": "",
+     "button_link": "",
+     "button_label": "",
+     "panel_checks": [
+      "SEC-regulated Unit Trust funds",
+      "PIA-regulated pension fund management",
+      "Independent trustee and custodian",
+      "Segregated client assets"
+     ],
+     "panel_heading": "Regulated and accountable.",
+     "panel_link_label": ""
+    }
+   ]
+  },
+  "/about/team": {
+   "path": "/about/team",
+   "name": "Our team",
+   "show_intro": true,
+   "eyebrow": "OUR PEOPLE",
+   "heading": "Experience with purpose.",
+   "intro": "The people behind your investment journey. Bringing together deep local knowledge, financial expertise and a shared commitment to your goals.",
+   "seo_title": "Our team",
+   "seo_description": "Meet the Board of Directors and management team guiding Longhorn Associates.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "da57441987",
+     "type": "team",
+     "data": [
+      {
+       "name": "Board of Directors",
+       "people": [
+        {
+         "name": "Chanda HJ Chileshe",
+         "designation": "CHAIRMAN",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/ChandaChileshe.jpg",
+          "alt": "Chanda HJ Chileshe",
+          "width": null,
+          "height": null
+         },
+         "bio": "Chanda is a seasoned lawyer and Managing Partner of Lloyd Jones & Collins with over 35 years experience in commercial and legal practice both locally and internationally. He holds a Bachelor of Arts – Joint Hons. in Law & Economics from the University of Keele as well as a Master of Laws Degree, LLM: Taxation, Insurance, Company Law from the University of London. He is a member of various professional bodies and has sat on various Boards including Finance Bank (Atlas Mara), Colgate Palmolive and the Revenue Appeals Tribunal, among others."
+        },
+        {
+         "name": "Namucana Musiwa",
+         "designation": "DIRECTOR",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/NamucanaMusiwa.jpg",
+          "alt": "Namucana Musiwa",
+          "width": null,
+          "height": null
+         },
+         "bio": "Namucana is an entrepreneur with extensive experience in governance and talent acquisition. She is the founder and CEO of Career Prospects Limited, one of the leading recruitment agencies in Zambia. She has served and continues to serve on various Boards including the Zambia Qualification Authority, Zambia Institute of Human Resources Management, Professional Insurance Corporation and the University of Zambia Council, Bank of Zambia REMCO, Zambia National Building Society REMCO, among others. Namucana holds a Bachelor of Arts in Public Administration and Economics obtained from the University of Zambia."
+        },
+        {
+         "name": "Banji Gideon Moono",
+         "designation": "DIRECTOR, CFA",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/BanjiMoono2.jpg",
+          "alt": "Banji Gideon Moono",
+          "width": null,
+          "height": null
+         },
+         "bio": "Banji is a qualified and experienced Finance, Accounting, and Investment professional with extensive experience in Banking and Investments. He has served in senior management positions with various commercial banks including Finance Bank and most recently, the United Bank for Africa where he is currently serving as the Group Head-Investor Relations based in Nigeria. Banji is a qualified Chartered Management Accountant (CIMA) and holder of the prestigious CFA Charter. He holds a Diploma in Treasury Management and is also a fellow of the Zambia Institute of Chartered Accountants (ZICA)."
+        },
+        {
+         "name": "Pathias Paupila",
+         "designation": "DIRECTOR",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/Pathius.jpg",
+          "alt": "Pathias Paupila",
+          "width": null,
+          "height": null
+         },
+         "bio": "Pathias is a qualified and experienced Legal, Credit, Risk and Compliance professional with extensive exposure to managing complex risk processes gained in several institutions for over 18 years. He possesses extensive experience in the allocation of capital to Small and Medium Enterprises (SMEs). Pathias also Chairs the Risk and Compliance Committee of Longhorn Associates Limited. He holds a Master of Science degree in Risk Management, a Bachelor of Laws degree and a Bachelor of Business Administration degree."
+        },
+        {
+         "name": "Andrew John Kangwa",
+         "designation": "INVESTMENT COMMITTEE MEMBER",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/Andrew.jpg",
+          "alt": "Andrew John Kangwa",
+          "width": null,
+          "height": null
+         },
+         "bio": "Andrew is an experienced finance professional and entrepreneur. Having spent several years working in the Finance division of mining group, First Quantum Mining Plc, he set up private enterprises focused on diversified sectors. Among other qualifications, he holds a Master of Business Administration (MBA)."
+        },
+        {
+         "name": "Dionysius Makunka",
+         "designation": "CEO, CFA",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/DionysiusMakunka.jpg",
+          "alt": "Dionysius Makunka",
+          "width": null,
+          "height": null
+         },
+         "bio": "Dionysius is a qualified and experienced Economics and Finance professional with over twenty (20) years of practice with various institutions. He spent about twenty years at the Bank of Zambia where he served in senior management positions prior to going into private practice. \r\n\r\nHe has also been involved in lecturing at the University of Zambia (Derivatives), ZIBFS (Investment Analysis & Portfolio Management) and the University of Lusaka (Risk Management). \r\n\r\nDionysius is a Chartered Accountant (ACCA) and holds the prestigious CFA Charter. \r\nHe also holds the Bachelor of Accountancy degree from the Copperbelt University as well as a Master of Science in Finance & Economics from Manchester University, UK."
+        }
+       ]
+      },
+      {
+       "name": "Management",
+       "people": [
+        {
+         "name": "Dionysius Makunka",
+         "designation": "CEO, CFA",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/DionysiusMakunka_xtDSIpC.jpg",
+          "alt": "Dionysius Makunka",
+          "width": null,
+          "height": null
+         },
+         "bio": "Dionysius is a qualified and experienced Economics and Finance professional with over twenty (20) years of practice with various institutions. He spent about twenty years at the Bank of Zambia where he served in senior management positions prior to going into private practice. \r\n\r\nHe has also been involved in lecturing at the University of Zambia (Derivatives), ZIBFS (Investment Analysis & Portfolio Management) and the University of Lusaka (Risk Management). \r\n\r\nDionysius is a Chartered Accountant (ACCA) and holds the prestigious CFA Charter. \r\nHe also holds the Bachelor of Accountancy degree from the Copperbelt University as well as a Master of Science in Finance & Economics from Manchester University, UK."
+        },
+        {
+         "name": "Brian Chintu",
+         "designation": "CHIEF INVESTMENTS OFFICER",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/BrianChilufyaChintu.jpg",
+          "alt": "Brian Chintu",
+          "width": null,
+          "height": null
+         },
+         "bio": "Brian is a qualified and experienced Finance and Investments professional with experience in management of assorted investment portfolios including Pension Funds and Collective Investments. \r\n\r\nHe has specialized in Investments during his time with the Madison Group where he served in various portfolios in Finance and Investments. More recently he served as Commercial Services Director at Zambia Airports Corporation. \r\n\r\nHe comes with a wealth of experience with particular focus in Corporate Finance, Investments and Accounting."
+        },
+        {
+         "name": "Marlon Nsofu",
+         "designation": "CHIEF SYSTEMS & DATA ANALYTICS OFFICER (CSDAO)",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/leadership/MarlonNsofu.jpg",
+          "alt": "Marlon Nsofu",
+          "width": null,
+          "height": null
+         },
+         "bio": "Marlon Nsofu is an investment professional and financial systems strategist with over 17 years of experience across institutional asset management, capital markets, and financial analytics.\r\n\r\nHe combines investment expertise with the design and development of technology- and data-driven systems that strengthen portfolio analytics, operations, reporting, and decision-making.\r\n\r\nHe holds a Bachelor of Science in Finance from the University of Maryland, College Park, USA, supported by certifications in computer science, software development, and data science."
+        },
+        {
+         "name": "Izukanji Nachiza Mwanza",
+         "designation": "CFO, ACCA",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/IzukanjiMwanza.jpg",
+          "alt": "Izukanji Nachiza Mwanza",
+          "width": null,
+          "height": null
+         },
+         "bio": "Izukanji started her accounting career with AMO Chartered Accountants in 2011 where she worked as a Management Trainee. She later worked at various institutions in the Finance and Accounting role. \r\n\r\nPrior to her accounting career, she pursued a diploma in Chemical Engineering at the Copperbelt University. Izukanji is a Chartered Accountant and holder of the ACCA qualification. She is also a member of both ACCA and ZICA."
+        },
+        {
+         "name": "Lewis Mwale",
+         "designation": "CHIEF PARTNERSHIPS OFFICER",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/lewis.jpg",
+          "alt": "Lewis Mwale",
+          "width": null,
+          "height": null
+         },
+         "bio": "Lewis is a qualified Social Security Expert and Financial Advisor with over 7 years work experience in the Pensions Industry in Zambia. \r\n\r\nHe holds a Bachelor's Degree in Business Administration from the Copperbelt University and is currently pursuing a Master of Business Administration (MBA) - Finance. Prior to joining Longhorn, Lewis worked as a Financial Controller for Innscor Zambia Limited and as a Credit and Debt Analyst for Vision Fund Zambia."
+        },
+        {
+         "name": "Patrick Edward Zulu",
+         "designation": "CHIEF CREDIT OPERATIONS & FINTECH OFFICER",
+         "photo": {
+          "url": "https://onboarding.quantwavesystems.com/media/leadership/Patrick.jpg",
+          "alt": "Patrick Edward Zulu",
+          "width": null,
+          "height": null
+         },
+         "bio": "Patrick is a seasoned Certified Credit Professional and management specialist with a proven record of building and leading diverse teams. \r\n\r\nHe holds an MBA in Accounting and Finance from the University of Liverpool and a BA with a bias in Economics from the University of Zambia. \r\n\r\nWith more than 18 years of experience, Patrick has worked across credit risk, strategic planning, human resource management and change management at leading institutions including Bayport Financial Services and Micro Finance Zambia Limited."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "/careers": {
+   "path": "/careers",
+   "name": "Careers",
+   "show_intro": true,
+   "eyebrow": "CAREERS",
+   "heading": "Build your career with us.",
+   "intro": "See the roles open at Longhorn Associates and apply online in a few minutes.",
+   "seo_title": "Careers",
+   "seo_description": "Current job openings at Longhorn Associates in Zambia. Read about each role and apply online.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "e5fef946d7",
+     "type": "jobs",
+     "eyebrow": "",
+     "heading": "Open roles.",
+     "empty_text": "New openings are posted on this page. Please check back soon.",
+     "empty_heading": "No roles are open right now.",
+     "data": []
+    }
+   ]
+  },
+  "/compare-funds": {
+   "path": "/compare-funds",
+   "name": "Compare funds",
+   "show_intro": true,
+   "eyebrow": "UNIT TRUST FUNDS",
+   "heading": "Every fund, side by side.",
+   "intro": "Choose up to three funds to see their minimums, risk profiles, holding periods and fees together.",
+   "seo_title": "Compare funds",
+   "seo_description": "Compare the minimum investment, risk profile, holding period and fees of Longhorn Unit Trust funds.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "286c1b016e",
+     "note": "General information, not a recommendation. Confirm current terms with Longhorn before investing. Returns are not guaranteed.",
+     "type": "fund_compare",
+     "heading": "",
+     "data": [
+      {
+       "name": "Equity Fund",
+       "slug": "equities",
+       "icon": "trending-up",
+       "summary": "Invest in equities with a long-term approach to capital growth.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "High Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Fixed Income Fund",
+       "slug": "fixed-income",
+       "icon": "landmark",
+       "summary": "Build a portfolio focused on government securities, deposits and fixed income instruments.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "3 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Listed Property Fund",
+       "slug": "property",
+       "icon": "building-2",
+       "summary": "Access in-country and global property exposure. Exiting the fund requires a buyer for your units.",
+       "paragraphs": [],
+       "minimum_amount": null,
+       "minimum_period": "",
+       "risk_profile": "",
+       "management_fee": null,
+       "initial_fee": null,
+       "withdrawal_fee": null,
+       "early_withdrawal_fee": null,
+       "valuation": "",
+       "income": "",
+       "fact_sheet": null
+      },
+      {
+       "name": "Multi Asset Fund",
+       "slug": "multi-asset",
+       "icon": "layers",
+       "summary": "Diversify across equities, bonds and money market instruments.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "6 Months",
+       "risk_profile": "Moderate Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Education Fund",
+       "slug": "education",
+       "icon": "graduation-cap",
+       "summary": "Plan ahead for your own education or your family’s learning journey.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "White Coat Fund",
+       "slug": "white-coat",
+       "icon": "heart-pulse",
+       "summary": "An investment fund designed for medical personnel to build financial stability.",
+       "paragraphs": [],
+       "minimum_amount": null,
+       "minimum_period": "",
+       "risk_profile": "",
+       "management_fee": null,
+       "initial_fee": null,
+       "withdrawal_fee": null,
+       "early_withdrawal_fee": null,
+       "valuation": "",
+       "income": "",
+       "fact_sheet": null
+      },
+      {
+       "name": "Gratuity Fund",
+       "slug": "gratuity",
+       "icon": "briefcase",
+       "summary": "Plan for gratuity obligations through a diversified investment portfolio.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "2.85",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "0",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      }
+     ]
+    }
+   ]
+  },
+  "/contact": {
+   "path": "/contact",
+   "name": "Contact us",
+   "show_intro": true,
+   "eyebrow": "LET’S CONNECT",
+   "heading": "Good things begin with a conversation.",
+   "intro": "Tell us what you’re working towards. Our team is here to help you take the next step.",
+   "seo_title": "Contact us",
+   "seo_description": "Speak with Longhorn Associates or visit our branches in Lusaka, Kitwe and Solwezi.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "b9a506d51f",
+     "text": "Tell us a little about what you need and our team will get back to you.",
+     "type": "enquiry_form",
+     "topics": [
+      "Unit Trust funds",
+      "Pensions",
+      "Credit",
+      "Stock broking",
+      "My account",
+      "Something else"
+     ],
+     "heading": "Send us a message."
+    },
+    {
+     "id": "bc533a4986",
+     "type": "branches",
+     "heading": "Closer than you think.",
+     "panel_text": "Contact us directly for investment advice, fund information or help with your account.",
+     "panel_heading": "Your goals.\nOur full attention.",
+     "data": [
+      {
+       "name": "Head Office, Lusaka",
+       "address": "Ground Floor, Gardenview Office Park\nPlot 1146/15, Lagos Road, Rhodespark\nP.O. Box 50655, Ridgeway",
+       "phone": "+260 211 25 25 40",
+       "email": "",
+       "hours": "",
+       "map_url": ""
+      },
+      {
+       "name": "Kitwe Branch",
+       "address": "Unit E, Second Floor, Building 2\nECL Business Park, Stand 7732\nFreedom Avenue",
+       "phone": "+260 950 85 36 41",
+       "email": "",
+       "hours": "",
+       "map_url": ""
+      },
+      {
+       "name": "Solwezi Branch",
+       "address": "Plot No. 133, Independence Ave\nFirst Floor, New Jaids Complex",
+       "phone": "+260 95 337 8634",
+       "email": "",
+       "hours": "",
+       "map_url": ""
+      }
+     ]
+    }
+   ]
+  },
+  "/documents": {
+   "path": "/documents",
+   "name": "Documents",
+   "show_intro": true,
+   "eyebrow": "DOCUMENTS",
+   "heading": "Forms and fact sheets, in one place.",
+   "intro": "Download the documents you need to choose a fund or manage your account.",
+   "seo_title": "Documents",
+   "seo_description": "Download Longhorn Associates fund fact sheets, forms and guides.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "69f9cbcd48",
+     "type": "documents",
+     "heading": "",
+     "empty_text": "Documents are being prepared. In the meantime, our team can send you any form or fact sheet.",
+     "data": []
+    }
+   ]
+  },
+  "/estimate-your-earnings": {
+   "path": "/estimate-your-earnings",
+   "name": "Estimate your earnings",
+   "show_intro": true,
+   "eyebrow": "YOUR INVESTMENT CALCULATOR",
+   "heading": "Estimate your earnings.",
+   "intro": "Explore investment growth across our Unit Trust funds. Choose your fund, deposit approach and investment period.",
+   "seo_title": "Estimate your earnings",
+   "seo_description": "Explore our Unit Trust funds with monthly, varying, lumpsum or hybrid deposit scenarios over 1–60 months.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "b87b9eb0b1",
+     "type": "calculator"
+    }
+   ]
+  },
+  "/insights": {
+   "path": "/insights",
+   "name": "Insights & knowledge",
+   "show_intro": true,
+   "eyebrow": "INSIGHTS & KNOWLEDGE",
+   "heading": "A clearer perspective.",
+   "intro": "Understanding your options is the first step towards confident investing. Explore the fundamentals and find answers to your questions.",
+   "seo_title": "Insights & knowledge",
+   "seo_description": "Build your investment knowledge with guidance and frequently asked questions from Longhorn Associates.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "c9251d881c",
+     "type": "articles",
+     "limit": "all",
+     "eyebrow": "LONGHORN NEWSROOM",
+     "heading": "Latest insights.",
+     "empty_text": "In the meantime, explore our investment guide or speak with our team.",
+     "empty_heading": "The next perspective is on its way.",
+     "data": []
+    },
+    {
+     "id": "9f4618922e",
+     "type": "faqs",
+     "eyebrow": "A LITTLE CLARITY GOES A LONG WAY",
+     "heading": "Your questions, answered.",
+     "data": [
+      {
+       "name": "Unit Trusts",
+       "faqs": [
+        {
+         "question": "What is a unit trust?",
+         "answer": "A unit trust is a collective investment scheme where money from many investors is pooled together and invested by a professional fund manager in approved assets such as treasury bills, bonds, fixed deposits, equities, and other permitted investments."
+        },
+        {
+         "question": "How does a unit trust work?",
+         "answer": "Investors buy units in a fund. The value of those units changes based on the performance of the fund’s underlying investments. Returns may come from interest, dividends, capital gains, or growth in the unit price."
+        },
+        {
+         "question": "Who manages the fund?",
+         "answer": "The fund is managed by Longhorn Associates Limited as the fund manager, in line with the investment mandate and applicable regulatory requirements."
+        },
+        {
+         "question": "Who regulates the unit trust funds?",
+         "answer": "The unit trust funds are regulated by the Securities and Exchange Commission."
+        }
+       ]
+      },
+      {
+       "name": "Investing",
+       "faqs": [
+        {
+         "question": "What is the minimum investment amount?",
+         "answer": "The minimum investment amount depends on the specific fund. Each fund fact sheet shows the applicable minimum investment amount and minimum investment period."
+        },
+        {
+         "question": "Can I invest in more than one fund?",
+         "answer": "Yes. An investor may invest in more than one fund depending on their investment objective, risk appetite, and investment horizon."
+        },
+        {
+         "question": "Can I make additional contributions?",
+         "answer": "Yes. Investors may make additional contributions to their investment account, subject to the applicable fund rules and minimum top-up requirements where applicable."
+        },
+        {
+         "question": "Can I withdraw my money?",
+         "answer": "Yes. Withdrawals are allowed subject to the fund’s terms, minimum investment period, liquidity rules, and any applicable withdrawal or early withdrawal fees."
+        }
+       ]
+      },
+      {
+       "name": "Risk and Returns",
+       "faqs": [
+        {
+         "question": "Are returns guaranteed?",
+         "answer": "Returns are generally not guaranteed unless specifically stated in the fund terms. The value of investments may rise or fall depending on market conditions and the performance of the underlying assets."
+        },
+        {
+         "question": "What does risk profile mean?",
+         "answer": "Risk profile describes the level of investment risk associated with a fund. A low-risk fund focuses more on capital preservation, while a high-risk fund may have greater return potential but higher volatility."
+        },
+        {
+         "question": "What assets do the funds invest in?",
+         "answer": "Funds may invest in asset types such as listed stocks, unlisted stocks, fixed term deposits, GRZ bonds, GRZ treasury bills, commercial paper, and corporate bonds, depending on the fund mandate."
+        }
+       ]
+      },
+      {
+       "name": "Accounts and Payments",
+       "faqs": [
+        {
+         "question": "Which bank account should I use for deposits?",
+         "answer": "Use the official collection account listed under the relevant fund fact sheet. Always confirm the fund name, bank, branch, sort code, account name, and bank account number before making a payment."
+        },
+        {
+         "question": "Can I deposit into any listed collection account?",
+         "answer": "Yes, provided the account is listed as an active collection account for the specific fund you are investing in."
+        },
+        {
+         "question": "What should I do after making a deposit?",
+         "answer": "After making a deposit, submit proof of payment through the required onboarding or client service channel so that the payment can be matched to your investment account."
+        }
+       ]
+      },
+      {
+       "name": "KYC and Onboarding",
+       "faqs": [
+        {
+         "question": "Why is KYC required?",
+         "answer": "KYC is required to verify investor identity, comply with regulatory obligations, prevent fraud, and ensure that investment accounts are opened for legitimate clients."
+        },
+        {
+         "question": "What documents are required for onboarding?",
+         "answer": "Required documents may include identification, proof of address, bank details, company documents for corporate clients, and any additional documents requested during the onboarding process."
+        },
+        {
+         "question": "Can minors invest?",
+         "answer": "Yes, minors may invest through a parent, guardian, or legally authorized representative, depending on the applicable account opening requirements."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "/investing-with-us": {
+   "path": "/investing-with-us",
+   "name": "Investing with us",
+   "show_intro": true,
+   "eyebrow": "INVESTING WITH US",
+   "heading": "Your ambition has a starting point.",
+   "intro": "You don’t need to have it all figured out. We’ll help you find a fund, understand your options and take the first step.",
+   "seo_title": "Investing with us",
+   "seo_description": "Your guide to starting an investment with Longhorn Associates, including account requirements and frequently asked questions.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "7900a34449",
+     "type": "steps",
+     "items": [
+      {
+       "text": "Think about what you want to achieve, your investment horizon and the level of risk you are comfortable with.",
+       "title": "Define your goal"
+      },
+      {
+       "text": "Explore our seven Unit Trust funds and speak with an advisor about which investment mandate fits your needs.",
+       "title": "Find your fund"
+      },
+      {
+       "text": "Complete the official application and verification process. Confirm your fund’s current terms and payment instructions before investing.",
+       "title": "Start your journey"
+      }
+     ]
+    },
+    {
+     "id": "c1ed046a78",
+     "body": "<p>Required documents depend on your account type and circumstances. Our official onboarding process will confirm what you need.</p>",
+     "note": "",
+     "type": "text_panel",
+     "checks": [
+      "Identification: NRC or passport",
+      "Proof of address or reference letter",
+      "Bank details and applicable income information",
+      "Additional company or guardian documents where required"
+     ],
+     "heading": "A little preparation.\nA confident first step.",
+     "new_tab": false,
+     "panel_body": "<p>Our advisors can explain minimum investments, fees, holding periods and fund-specific withdrawal terms.</p>",
+     "panel_link": "/contact",
+     "button_link": "/portal",
+     "button_label": "Explore account options",
+     "panel_checks": [],
+     "panel_heading": "Start with a conversation.",
+     "panel_link_label": "Talk to our team"
+    },
+    {
+     "id": "0e8035034f",
+     "type": "faqs",
+     "eyebrow": "A LITTLE CLARITY GOES A LONG WAY",
+     "heading": "Your questions, answered.",
+     "data": [
+      {
+       "name": "Unit Trusts",
+       "faqs": [
+        {
+         "question": "What is a unit trust?",
+         "answer": "A unit trust is a collective investment scheme where money from many investors is pooled together and invested by a professional fund manager in approved assets such as treasury bills, bonds, fixed deposits, equities, and other permitted investments."
+        },
+        {
+         "question": "How does a unit trust work?",
+         "answer": "Investors buy units in a fund. The value of those units changes based on the performance of the fund’s underlying investments. Returns may come from interest, dividends, capital gains, or growth in the unit price."
+        },
+        {
+         "question": "Who manages the fund?",
+         "answer": "The fund is managed by Longhorn Associates Limited as the fund manager, in line with the investment mandate and applicable regulatory requirements."
+        },
+        {
+         "question": "Who regulates the unit trust funds?",
+         "answer": "The unit trust funds are regulated by the Securities and Exchange Commission."
+        }
+       ]
+      },
+      {
+       "name": "Investing",
+       "faqs": [
+        {
+         "question": "What is the minimum investment amount?",
+         "answer": "The minimum investment amount depends on the specific fund. Each fund fact sheet shows the applicable minimum investment amount and minimum investment period."
+        },
+        {
+         "question": "Can I invest in more than one fund?",
+         "answer": "Yes. An investor may invest in more than one fund depending on their investment objective, risk appetite, and investment horizon."
+        },
+        {
+         "question": "Can I make additional contributions?",
+         "answer": "Yes. Investors may make additional contributions to their investment account, subject to the applicable fund rules and minimum top-up requirements where applicable."
+        },
+        {
+         "question": "Can I withdraw my money?",
+         "answer": "Yes. Withdrawals are allowed subject to the fund’s terms, minimum investment period, liquidity rules, and any applicable withdrawal or early withdrawal fees."
+        }
+       ]
+      },
+      {
+       "name": "Risk and Returns",
+       "faqs": [
+        {
+         "question": "Are returns guaranteed?",
+         "answer": "Returns are generally not guaranteed unless specifically stated in the fund terms. The value of investments may rise or fall depending on market conditions and the performance of the underlying assets."
+        },
+        {
+         "question": "What does risk profile mean?",
+         "answer": "Risk profile describes the level of investment risk associated with a fund. A low-risk fund focuses more on capital preservation, while a high-risk fund may have greater return potential but higher volatility."
+        },
+        {
+         "question": "What assets do the funds invest in?",
+         "answer": "Funds may invest in asset types such as listed stocks, unlisted stocks, fixed term deposits, GRZ bonds, GRZ treasury bills, commercial paper, and corporate bonds, depending on the fund mandate."
+        }
+       ]
+      },
+      {
+       "name": "Accounts and Payments",
+       "faqs": [
+        {
+         "question": "Which bank account should I use for deposits?",
+         "answer": "Use the official collection account listed under the relevant fund fact sheet. Always confirm the fund name, bank, branch, sort code, account name, and bank account number before making a payment."
+        },
+        {
+         "question": "Can I deposit into any listed collection account?",
+         "answer": "Yes, provided the account is listed as an active collection account for the specific fund you are investing in."
+        },
+        {
+         "question": "What should I do after making a deposit?",
+         "answer": "After making a deposit, submit proof of payment through the required onboarding or client service channel so that the payment can be matched to your investment account."
+        }
+       ]
+      },
+      {
+       "name": "KYC and Onboarding",
+       "faqs": [
+        {
+         "question": "Why is KYC required?",
+         "answer": "KYC is required to verify investor identity, comply with regulatory obligations, prevent fraud, and ensure that investment accounts are opened for legitimate clients."
+        },
+        {
+         "question": "What documents are required for onboarding?",
+         "answer": "Required documents may include identification, proof of address, bank details, company documents for corporate clients, and any additional documents requested during the onboarding process."
+        },
+        {
+         "question": "Can minors invest?",
+         "answer": "Yes, minors may invest through a parent, guardian, or legally authorized representative, depending on the applicable account opening requirements."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "/portal": {
+   "path": "/portal",
+   "name": "Client services",
+   "show_intro": true,
+   "eyebrow": "CLIENT SERVICES",
+   "heading": "Your journey starts here.",
+   "intro": "New to Longhorn or already part of the journey? Find the right next step for you.",
+   "seo_title": "Client services",
+   "seo_description": "Start an application, access an existing account or get help with your Longhorn client login.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "bfd40275e1",
+     "note": "Applications and account access continue through Longhorn’s existing official website and client system. This site does not collect your identity documents or login details.",
+     "type": "portal_cards",
+     "items": [
+      {
+       "text": "Start your official application for Unit Trusts, credit, stock broking or another Longhorn service.",
+       "title": "Make your first move.",
+       "eyebrow": "NEW CLIENTS",
+       "button_link": "/portal/new-application",
+       "button_label": "New application"
+      },
+      {
+       "text": "Access your portfolio or request an additional Unit Trust account through the official client system.",
+       "title": "Keep moving forward.",
+       "eyebrow": "EXISTING CLIENTS",
+       "button_link": "/portal/existing-client",
+       "button_label": "Existing client services"
+      },
+      {
+       "text": "Get help activating your client account or resetting your password through the official service.",
+       "title": "Let’s get you connected.",
+       "eyebrow": "ACCOUNT SUPPORT",
+       "button_link": "/portal/account-help",
+       "button_label": "Account help"
+      }
+     ]
+    }
+   ]
+  },
+  "/portal/account-help": {
+   "path": "/portal/account-help",
+   "name": "Account help",
+   "show_intro": true,
+   "eyebrow": "ACCOUNT HELP",
+   "heading": "Let’s get you back on track.",
+   "intro": "Use the official account support page to reset your password or request first-time activation. You can also contact our team directly.",
+   "seo_title": "Account help",
+   "seo_description": "Use the official account support page to reset your password or request first-time activation. You can also contact our team directly.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "87f9fb67e2",
+     "body": "<p>Continue on Longhorn’s official service. We will never ask you to enter your client password or upload identity documents on an unconnected form.</p>",
+     "note": "Opens the existing official service in a new tab. No application or account request is submitted by this button.",
+     "type": "text_panel",
+     "checks": [],
+     "heading": "A secure, familiar next step.",
+     "new_tab": true,
+     "panel_body": "<p>Our team can help with your application or account access.</p><p><a href=\"mailto:info@longhorn-associates.com\" rel=\"noopener noreferrer\">Email Longhorn</a></p><p><a href=\"tel:+260211252540\" rel=\"noopener noreferrer\">+260 211 25 25 40</a></p>",
+     "panel_link": "/contact",
+     "button_link": "https://longhorn-associates.com/portal/account-help",
+     "button_label": "Continue to account support",
+     "panel_checks": [],
+     "panel_heading": "Need a hand?",
+     "panel_link_label": "Find your branch"
+    }
+   ]
+  },
+  "/portal/existing-client": {
+   "path": "/portal/existing-client",
+   "name": "Existing client services",
+   "show_intro": true,
+   "eyebrow": "EXISTING CLIENT SERVICES",
+   "heading": "Your next chapter is ready.",
+   "intro": "Sign in to view your investment account, or use the official website to request an additional Unit Trust account.",
+   "seo_title": "Existing client services",
+   "seo_description": "Sign in to view your investment account, or use the official website to request an additional Unit Trust account.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "d1ed181932",
+     "body": "<p>Continue on Longhorn’s official service. We will never ask you to enter your client password or upload identity documents on an unconnected form.</p><p><a href=\"https://longhorn-associates.com/portal/existing-client\" rel=\"noopener noreferrer\">Request an additional Unit Trust account</a></p>",
+     "note": "Opens the existing official service in a new tab. No application or account request is submitted by this button.",
+     "type": "text_panel",
+     "checks": [],
+     "heading": "A secure, familiar next step.",
+     "new_tab": true,
+     "panel_body": "<p>Our team can help with your application or account access.</p><p><a href=\"mailto:info@longhorn-associates.com\" rel=\"noopener noreferrer\">Email Longhorn</a></p><p><a href=\"tel:+260211252540\" rel=\"noopener noreferrer\">+260 211 25 25 40</a></p>",
+     "panel_link": "/contact",
+     "button_link": "https://longsmart.longhorn-associates.com/web/login",
+     "button_label": "Open client login",
+     "panel_checks": [],
+     "panel_heading": "Need a hand?",
+     "panel_link_label": "Find your branch"
+    }
+   ]
+  },
+  "/portal/new-application": {
+   "path": "/portal/new-application",
+   "name": "New application",
+   "show_intro": true,
+   "eyebrow": "NEW APPLICATION",
+   "heading": "Start something meaningful.",
+   "intro": "Complete the official Longhorn application for your chosen service. Your identity documents and account information are handled by the existing application service.",
+   "seo_title": "New application",
+   "seo_description": "Complete the official Longhorn application for your chosen service. Your identity documents and account information are handled by the existing application service.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "34b0b64216",
+     "body": "<p>Continue on Longhorn’s official service. We will never ask you to enter your client password or upload identity documents on an unconnected form.</p>",
+     "note": "Opens the existing official service in a new tab. No application or account request is submitted by this button.",
+     "type": "text_panel",
+     "checks": [],
+     "heading": "A secure, familiar next step.",
+     "new_tab": true,
+     "panel_body": "<p>Our team can help with your application or account access.</p><p><a href=\"mailto:info@longhorn-associates.com\" rel=\"noopener noreferrer\">Email Longhorn</a></p><p><a href=\"tel:+260211252540\" rel=\"noopener noreferrer\">+260 211 25 25 40</a></p>",
+     "panel_link": "/contact",
+     "button_link": "https://longhorn-associates.com/portal/new-application",
+     "button_label": "Continue to official application",
+     "panel_checks": [],
+     "panel_heading": "Need a hand?",
+     "panel_link_label": "Find your branch"
+    }
+   ]
+  },
+  "/products": {
+   "path": "/products",
+   "name": "Our solutions",
+   "show_intro": true,
+   "eyebrow": "OUR SOLUTIONS",
+   "heading": "Built for what matters to you.",
+   "intro": "Grow, protect and put your wealth to work with investment solutions designed around your ambitions.",
+   "seo_title": "Our solutions",
+   "seo_description": "Explore pension management, Unit Trusts, credit, stock broking, advisory and risk management.",
+   "share_image": null,
+   "blocks": [
+    {
+     "id": "222ebe5620",
+     "link": "",
+     "text": "",
+     "type": "solutions",
+     "compact": false,
+     "eyebrow": "",
+     "heading": "",
+     "link_label": "",
+     "data": [
+      {
+       "title": "Pension Fund Management",
+       "slug": "pension-fund-management",
+       "subtitle": "PIA-regulated retirement security",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our pension fund management service ensures your retirement savings are professionally managed under strict PIA regulatory oversight. We design bespoke pension solutions for individuals, SMEs, and large corporates — delivering competitive, long-term returns while safeguarding your future."
+       ],
+       "points": [
+        "PIA-licensed and regulated",
+        "Corporate and individual schemes",
+        "Risk-graded investment options",
+        "Regular actuarial reviews",
+        "Comprehensive member reporting",
+        "Flexible contribution structures"
+       ],
+       "icon": "shield-check",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/pension_fund_466x336.jpg",
+        "alt": "Pension Fund Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Unit Trust Fund Management",
+       "slug": "unit-trust-fund-management",
+       "subtitle": "SEC-regulated collective investment schemes",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our SEC-regulated Unit Trust pools investor funds into professionally managed portfolios, making diversified investing accessible to every Zambian. With contributions starting from just K100 per month, investors can participate in our Retail Collective Investment Scheme and build long-term wealth."
+       ],
+       "points": [
+        "SEC authorized and monitored",
+        "Multiple professionally managed funds",
+        "Start with as little as K100/month",
+        "Tripartite governance structure",
+        "Online portfolio tracking",
+        "No maximum investment limit"
+       ],
+       "icon": "layers",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/02_Unit_Trust_Fund_Management.jpg_466x336.jpg",
+        "alt": "Unit Trust Fund Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": true
+      },
+      {
+       "title": "Credit",
+       "slug": "credit",
+       "subtitle": "Flexible financing solutions",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Access tailored credit solutions designed to meet your personal and business financing needs. Leveraging our deep understanding of Zambia’s financial landscape, we provide flexible and competitive funding options to support business growth, property acquisition, and short-term working capital requirements."
+       ],
+       "points": [
+        "Competitive interest rates",
+        "Flexible repayment terms",
+        "Personal and business credit",
+        "Quick turnaround on applications",
+        "Dedicated credit advisor",
+        "Transparent fee structure"
+       ],
+       "icon": "briefcase",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/03_Credit.jpg_466x336.jpg",
+        "alt": "Credit",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Securities & Stock Broking",
+       "slug": "securities-stock-broking",
+       "subtitle": "Trade on the Lusaka Securities Exchange",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Buy and sell equities listed on the Lusaka Securities Exchange (LuSE) with the support of our licensed stockbrokers. We provide market insights, research-driven investment guidance, and efficient trade execution to help you build, manage, and grow your investment portfolio with confidence."
+       ],
+       "points": [
+        "Licensed LuSE broker",
+        "Real-time market data and insights",
+        "Research-driven trade recommendations",
+        "Efficient order execution",
+        "Portfolio monitoring and reporting",
+        "Access to IPOs and rights issues"
+       ],
+       "icon": "trending-up",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/04_Securities_and_Stock_Brokering.jpg_466x336.jpg",
+        "alt": "Securities & Stock Broking",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Consultancy & Advisory",
+       "slug": "consultancy-advisory",
+       "subtitle": "Expert financial guidance",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "Our licensed advisors provide personalized, objective investment guidance — from portfolio structuring and market analysis to comprehensive financial planning. Whether you are a first-time investor or a seasoned professional, we give you the insight and strategies you need to make confident financial decisions."
+       ],
+       "points": [
+        "Licensed",
+        "independent advisors",
+        "Comprehensive financial needs analysis",
+        "Market research and commentary",
+        "Investment proposal and planning",
+        "Ongoing monitoring and review",
+        "Multi-asset class coverage"
+       ],
+       "icon": "landmark",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/1971390b-bccd-4417-9112-4ba4c9375042_466x336.jpg",
+        "alt": "Consultancy & Advisory",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      },
+      {
+       "title": "Risk Management",
+       "slug": "risk-management",
+       "subtitle": "Protect and preserve your wealth",
+       "heading": "Your ambitions, expertly supported.",
+       "paragraphs": [
+        "We help identify, assess, and manage investment risks through robust, institutional-grade risk management frameworks. By monitoring market, credit, liquidity, and currency risks, we help protect your wealth and support more resilient long-term investment outcomes."
+       ],
+       "points": [
+        "Comprehensive risk assessment",
+        "Portfolio stress testing",
+        "Currency and market risk mitigation",
+        "Regulatory compliance oversight",
+        "Ongoing risk monitoring",
+        "Custom risk reporting"
+       ],
+       "icon": "building-2",
+       "image": {
+        "url": "https://onboarding.quantwavesystems.com/media/service_pages/06_Risk_Management.jpg_466x336.jpg",
+        "alt": "Risk Management",
+        "width": null,
+        "height": null
+       },
+       "show_funds": false
+      }
+     ]
+    },
+    {
+     "id": "5684bfffbd",
+     "type": "funds",
+     "eyebrow": "OUR UNIT TRUST FUNDS",
+     "heading": "More ways to look forward.",
+     "data": [
+      {
+       "name": "Equity Fund",
+       "slug": "equities",
+       "icon": "trending-up",
+       "summary": "Invest in equities with a long-term approach to capital growth.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "High Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Fixed Income Fund",
+       "slug": "fixed-income",
+       "icon": "landmark",
+       "summary": "Build a portfolio focused on government securities, deposits and fixed income instruments.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "3 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Listed Property Fund",
+       "slug": "property",
+       "icon": "building-2",
+       "summary": "Access in-country and global property exposure. Exiting the fund requires a buyer for your units.",
+       "paragraphs": [],
+       "minimum_amount": null,
+       "minimum_period": "",
+       "risk_profile": "",
+       "management_fee": null,
+       "initial_fee": null,
+       "withdrawal_fee": null,
+       "early_withdrawal_fee": null,
+       "valuation": "",
+       "income": "",
+       "fact_sheet": null
+      },
+      {
+       "name": "Multi Asset Fund",
+       "slug": "multi-asset",
+       "icon": "layers",
+       "summary": "Diversify across equities, bonds and money market instruments.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "6 Months",
+       "risk_profile": "Moderate Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "Education Fund",
+       "slug": "education",
+       "icon": "graduation-cap",
+       "summary": "Plan ahead for your own education or your family’s learning journey.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "3.5",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "5",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      },
+      {
+       "name": "White Coat Fund",
+       "slug": "white-coat",
+       "icon": "heart-pulse",
+       "summary": "An investment fund designed for medical personnel to build financial stability.",
+       "paragraphs": [],
+       "minimum_amount": null,
+       "minimum_period": "",
+       "risk_profile": "",
+       "management_fee": null,
+       "initial_fee": null,
+       "withdrawal_fee": null,
+       "early_withdrawal_fee": null,
+       "valuation": "",
+       "income": "",
+       "fact_sheet": null
+      },
+      {
+       "name": "Gratuity Fund",
+       "slug": "gratuity",
+       "icon": "briefcase",
+       "summary": "Plan for gratuity obligations through a diversified investment portfolio.",
+       "paragraphs": [],
+       "minimum_amount": "100",
+       "minimum_period": "12 Months",
+       "risk_profile": "Low Risk",
+       "management_fee": "2.85",
+       "initial_fee": "0",
+       "withdrawal_fee": "0",
+       "early_withdrawal_fee": "0",
+       "valuation": "Daily",
+       "income": "Reinvested",
+       "fact_sheet": null
+      }
+     ]
+    },
+    {
+     "id": "aa5776ea98",
+     "text": "Put the published terms of up to three funds side by side.",
+     "type": "cta",
+     "heading": "Not sure which fund to read about first?",
+     "button_link": "/compare-funds",
+     "button_label": "Compare funds"
+    }
+   ]
+  }
+ },
+ "services": {
+  "pension-fund-management": {
+   "title": "Pension Fund Management",
+   "slug": "pension-fund-management",
+   "subtitle": "PIA-regulated retirement security",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "Our pension fund management service ensures your retirement savings are professionally managed under strict PIA regulatory oversight. We design bespoke pension solutions for individuals, SMEs, and large corporates — delivering competitive, long-term returns while safeguarding your future."
+   ],
+   "points": [
+    "PIA-licensed and regulated",
+    "Corporate and individual schemes",
+    "Risk-graded investment options",
+    "Regular actuarial reviews",
+    "Comprehensive member reporting",
+    "Flexible contribution structures"
+   ],
+   "icon": "shield-check",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/pension_fund_466x336.jpg",
+    "alt": "Pension Fund Management",
+    "width": null,
+    "height": null
+   },
+   "show_funds": false,
+   "funds": []
+  },
+  "unit-trust-fund-management": {
+   "title": "Unit Trust Fund Management",
+   "slug": "unit-trust-fund-management",
+   "subtitle": "SEC-regulated collective investment schemes",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "Our SEC-regulated Unit Trust pools investor funds into professionally managed portfolios, making diversified investing accessible to every Zambian. With contributions starting from just K100 per month, investors can participate in our Retail Collective Investment Scheme and build long-term wealth."
+   ],
+   "points": [
+    "SEC authorized and monitored",
+    "Multiple professionally managed funds",
+    "Start with as little as K100/month",
+    "Tripartite governance structure",
+    "Online portfolio tracking",
+    "No maximum investment limit"
+   ],
+   "icon": "layers",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/02_Unit_Trust_Fund_Management.jpg_466x336.jpg",
+    "alt": "Unit Trust Fund Management",
+    "width": null,
+    "height": null
+   },
+   "show_funds": true,
+   "funds": [
+    {
+     "name": "Equity Fund",
+     "slug": "equities",
+     "icon": "trending-up",
+     "summary": "Invest in equities with a long-term approach to capital growth.",
+     "paragraphs": [],
+     "minimum_amount": "100",
+     "minimum_period": "12 Months",
+     "risk_profile": "High Risk",
+     "management_fee": "3.5",
+     "initial_fee": "0",
+     "withdrawal_fee": "0",
+     "early_withdrawal_fee": "5",
+     "valuation": "Daily",
+     "income": "Reinvested",
+     "fact_sheet": null
+    },
+    {
+     "name": "Fixed Income Fund",
+     "slug": "fixed-income",
+     "icon": "landmark",
+     "summary": "Build a portfolio focused on government securities, deposits and fixed income instruments.",
+     "paragraphs": [],
+     "minimum_amount": "100",
+     "minimum_period": "3 Months",
+     "risk_profile": "Low Risk",
+     "management_fee": "3.5",
+     "initial_fee": "0",
+     "withdrawal_fee": "0",
+     "early_withdrawal_fee": "5",
+     "valuation": "Daily",
+     "income": "Reinvested",
+     "fact_sheet": null
+    },
+    {
+     "name": "Listed Property Fund",
+     "slug": "property",
+     "icon": "building-2",
+     "summary": "Access in-country and global property exposure. Exiting the fund requires a buyer for your units.",
+     "paragraphs": [],
+     "minimum_amount": null,
+     "minimum_period": "",
+     "risk_profile": "",
+     "management_fee": null,
+     "initial_fee": null,
+     "withdrawal_fee": null,
+     "early_withdrawal_fee": null,
+     "valuation": "",
+     "income": "",
+     "fact_sheet": null
+    },
+    {
+     "name": "Multi Asset Fund",
+     "slug": "multi-asset",
+     "icon": "layers",
+     "summary": "Diversify across equities, bonds and money market instruments.",
+     "paragraphs": [],
+     "minimum_amount": "100",
+     "minimum_period": "6 Months",
+     "risk_profile": "Moderate Risk",
+     "management_fee": "3.5",
+     "initial_fee": "0",
+     "withdrawal_fee": "0",
+     "early_withdrawal_fee": "5",
+     "valuation": "Daily",
+     "income": "Reinvested",
+     "fact_sheet": null
+    },
+    {
+     "name": "Education Fund",
+     "slug": "education",
+     "icon": "graduation-cap",
+     "summary": "Plan ahead for your own education or your family’s learning journey.",
+     "paragraphs": [],
+     "minimum_amount": "100",
+     "minimum_period": "12 Months",
+     "risk_profile": "Low Risk",
+     "management_fee": "3.5",
+     "initial_fee": "0",
+     "withdrawal_fee": "0",
+     "early_withdrawal_fee": "5",
+     "valuation": "Daily",
+     "income": "Reinvested",
+     "fact_sheet": null
+    },
+    {
+     "name": "White Coat Fund",
+     "slug": "white-coat",
+     "icon": "heart-pulse",
+     "summary": "An investment fund designed for medical personnel to build financial stability.",
+     "paragraphs": [],
+     "minimum_amount": null,
+     "minimum_period": "",
+     "risk_profile": "",
+     "management_fee": null,
+     "initial_fee": null,
+     "withdrawal_fee": null,
+     "early_withdrawal_fee": null,
+     "valuation": "",
+     "income": "",
+     "fact_sheet": null
+    },
+    {
+     "name": "Gratuity Fund",
+     "slug": "gratuity",
+     "icon": "briefcase",
+     "summary": "Plan for gratuity obligations through a diversified investment portfolio.",
+     "paragraphs": [],
+     "minimum_amount": "100",
+     "minimum_period": "12 Months",
+     "risk_profile": "Low Risk",
+     "management_fee": "2.85",
+     "initial_fee": "0",
+     "withdrawal_fee": "0",
+     "early_withdrawal_fee": "0",
+     "valuation": "Daily",
+     "income": "Reinvested",
+     "fact_sheet": null
+    }
+   ]
+  },
+  "credit": {
+   "title": "Credit",
+   "slug": "credit",
+   "subtitle": "Flexible financing solutions",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "Access tailored credit solutions designed to meet your personal and business financing needs. Leveraging our deep understanding of Zambia’s financial landscape, we provide flexible and competitive funding options to support business growth, property acquisition, and short-term working capital requirements."
+   ],
+   "points": [
+    "Competitive interest rates",
+    "Flexible repayment terms",
+    "Personal and business credit",
+    "Quick turnaround on applications",
+    "Dedicated credit advisor",
+    "Transparent fee structure"
+   ],
+   "icon": "briefcase",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/03_Credit.jpg_466x336.jpg",
+    "alt": "Credit",
+    "width": null,
+    "height": null
+   },
+   "show_funds": false,
+   "funds": []
+  },
+  "securities-stock-broking": {
+   "title": "Securities & Stock Broking",
+   "slug": "securities-stock-broking",
+   "subtitle": "Trade on the Lusaka Securities Exchange",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "Buy and sell equities listed on the Lusaka Securities Exchange (LuSE) with the support of our licensed stockbrokers. We provide market insights, research-driven investment guidance, and efficient trade execution to help you build, manage, and grow your investment portfolio with confidence."
+   ],
+   "points": [
+    "Licensed LuSE broker",
+    "Real-time market data and insights",
+    "Research-driven trade recommendations",
+    "Efficient order execution",
+    "Portfolio monitoring and reporting",
+    "Access to IPOs and rights issues"
+   ],
+   "icon": "trending-up",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/04_Securities_and_Stock_Brokering.jpg_466x336.jpg",
+    "alt": "Securities & Stock Broking",
+    "width": null,
+    "height": null
+   },
+   "show_funds": false,
+   "funds": []
+  },
+  "consultancy-advisory": {
+   "title": "Consultancy & Advisory",
+   "slug": "consultancy-advisory",
+   "subtitle": "Expert financial guidance",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "Our licensed advisors provide personalized, objective investment guidance — from portfolio structuring and market analysis to comprehensive financial planning. Whether you are a first-time investor or a seasoned professional, we give you the insight and strategies you need to make confident financial decisions."
+   ],
+   "points": [
+    "Licensed",
+    "independent advisors",
+    "Comprehensive financial needs analysis",
+    "Market research and commentary",
+    "Investment proposal and planning",
+    "Ongoing monitoring and review",
+    "Multi-asset class coverage"
+   ],
+   "icon": "landmark",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/1971390b-bccd-4417-9112-4ba4c9375042_466x336.jpg",
+    "alt": "Consultancy & Advisory",
+    "width": null,
+    "height": null
+   },
+   "show_funds": false,
+   "funds": []
+  },
+  "risk-management": {
+   "title": "Risk Management",
+   "slug": "risk-management",
+   "subtitle": "Protect and preserve your wealth",
+   "heading": "Your ambitions, expertly supported.",
+   "paragraphs": [
+    "We help identify, assess, and manage investment risks through robust, institutional-grade risk management frameworks. By monitoring market, credit, liquidity, and currency risks, we help protect your wealth and support more resilient long-term investment outcomes."
+   ],
+   "points": [
+    "Comprehensive risk assessment",
+    "Portfolio stress testing",
+    "Currency and market risk mitigation",
+    "Regulatory compliance oversight",
+    "Ongoing risk monitoring",
+    "Custom risk reporting"
+   ],
+   "icon": "building-2",
+   "image": {
+    "url": "https://onboarding.quantwavesystems.com/media/service_pages/06_Risk_Management.jpg_466x336.jpg",
+    "alt": "Risk Management",
+    "width": null,
+    "height": null
+   },
+   "show_funds": false,
+   "funds": []
+  }
+ },
+ "funds": {
+  "equities": {
+   "name": "Equity Fund",
+   "slug": "equities",
+   "icon": "trending-up",
+   "summary": "Invest in equities with a long-term approach to capital growth.",
+   "paragraphs": [],
+   "minimum_amount": "100",
+   "minimum_period": "12 Months",
+   "risk_profile": "High Risk",
+   "management_fee": "3.5",
+   "initial_fee": "0",
+   "withdrawal_fee": "0",
+   "early_withdrawal_fee": "5",
+   "valuation": "Daily",
+   "income": "Reinvested",
+   "fact_sheet": null
+  },
+  "fixed-income": {
+   "name": "Fixed Income Fund",
+   "slug": "fixed-income",
+   "icon": "landmark",
+   "summary": "Build a portfolio focused on government securities, deposits and fixed income instruments.",
+   "paragraphs": [],
+   "minimum_amount": "100",
+   "minimum_period": "3 Months",
+   "risk_profile": "Low Risk",
+   "management_fee": "3.5",
+   "initial_fee": "0",
+   "withdrawal_fee": "0",
+   "early_withdrawal_fee": "5",
+   "valuation": "Daily",
+   "income": "Reinvested",
+   "fact_sheet": null
+  },
+  "property": {
+   "name": "Listed Property Fund",
+   "slug": "property",
+   "icon": "building-2",
+   "summary": "Access in-country and global property exposure. Exiting the fund requires a buyer for your units.",
+   "paragraphs": [],
+   "minimum_amount": null,
+   "minimum_period": "",
+   "risk_profile": "",
+   "management_fee": null,
+   "initial_fee": null,
+   "withdrawal_fee": null,
+   "early_withdrawal_fee": null,
+   "valuation": "",
+   "income": "",
+   "fact_sheet": null
+  },
+  "multi-asset": {
+   "name": "Multi Asset Fund",
+   "slug": "multi-asset",
+   "icon": "layers",
+   "summary": "Diversify across equities, bonds and money market instruments.",
+   "paragraphs": [],
+   "minimum_amount": "100",
+   "minimum_period": "6 Months",
+   "risk_profile": "Moderate Risk",
+   "management_fee": "3.5",
+   "initial_fee": "0",
+   "withdrawal_fee": "0",
+   "early_withdrawal_fee": "5",
+   "valuation": "Daily",
+   "income": "Reinvested",
+   "fact_sheet": null
+  },
+  "education": {
+   "name": "Education Fund",
+   "slug": "education",
+   "icon": "graduation-cap",
+   "summary": "Plan ahead for your own education or your family’s learning journey.",
+   "paragraphs": [],
+   "minimum_amount": "100",
+   "minimum_period": "12 Months",
+   "risk_profile": "Low Risk",
+   "management_fee": "3.5",
+   "initial_fee": "0",
+   "withdrawal_fee": "0",
+   "early_withdrawal_fee": "5",
+   "valuation": "Daily",
+   "income": "Reinvested",
+   "fact_sheet": null
+  },
+  "white-coat": {
+   "name": "White Coat Fund",
+   "slug": "white-coat",
+   "icon": "heart-pulse",
+   "summary": "An investment fund designed for medical personnel to build financial stability.",
+   "paragraphs": [],
+   "minimum_amount": null,
+   "minimum_period": "",
+   "risk_profile": "",
+   "management_fee": null,
+   "initial_fee": null,
+   "withdrawal_fee": null,
+   "early_withdrawal_fee": null,
+   "valuation": "",
+   "income": "",
+   "fact_sheet": null
+  },
+  "gratuity": {
+   "name": "Gratuity Fund",
+   "slug": "gratuity",
+   "icon": "briefcase",
+   "summary": "Plan for gratuity obligations through a diversified investment portfolio.",
+   "paragraphs": [],
+   "minimum_amount": "100",
+   "minimum_period": "12 Months",
+   "risk_profile": "Low Risk",
+   "management_fee": "2.85",
+   "initial_fee": "0",
+   "withdrawal_fee": "0",
+   "early_withdrawal_fee": "0",
+   "valuation": "Daily",
+   "income": "Reinvested",
+   "fact_sheet": null
+  }
+ },
+ "articles": {},
+ "jobs": {},
+ "knowledge": "# Services\n- Pension Fund Management (/products/pension-fund-management): Our pension fund management service ensures your retirement savings are professionally managed under strict PIA regulatory oversight. We design bespoke pension solutions for individuals, SMEs, and large corporates — delivering competitive, long-term returns while safeguarding your future. Includes: PIA-licensed and regulated; Corporate and individual schemes; Risk-graded investment options; Regular actuarial reviews; Comprehensive member reporting; Flexible contribution structures.\n- Unit Trust Fund Management (/products/unit-trust-fund-management): Our SEC-regulated Unit Trust pools investor funds into professionally managed portfolios, making diversified investing accessible to every Zambian. With contributions starting from just K100 per month, investors can participate in our Retail Collective Investment Scheme and build long-term wealth. Includes: SEC authorized and monitored; Multiple professionally managed funds; Start with as little as K100/month; Tripartite governance structure; Online portfolio tracking; No maximum investment limit.\n- Credit (/products/credit): Access tailored credit solutions designed to meet your personal and business financing needs. Leveraging our deep understanding of Zambia’s financial landscape, we provide flexible and competitive funding options to support business growth, property acquisition, and short-term working capital requirements. Includes: Competitive interest rates; Flexible repayment terms; Personal and business credit; Quick turnaround on applications; Dedicated credit advisor; Transparent fee structure.\n- Securities & Stock Broking (/products/securities-stock-broking): Buy and sell equities listed on the Lusaka Securities Exchange (LuSE) with the support of our licensed stockbrokers. We provide market insights, research-driven investment guidance, and efficient trade execution to help you build, manage, and grow your investment portfolio with confidence. Includes: Licensed LuSE broker; Real-time market data and insights; Research-driven trade recommendations; Efficient order execution; Portfolio monitoring and reporting; Access to IPOs and rights issues.\n- Consultancy & Advisory (/products/consultancy-advisory): Our licensed advisors provide personalized, objective investment guidance — from portfolio structuring and market analysis to comprehensive financial planning. Whether you are a first-time investor or a seasoned professional, we give you the insight and strategies you need to make confident financial decisions. Includes: Licensed; independent advisors; Comprehensive financial needs analysis; Market research and commentary; Investment proposal and planning; Ongoing monitoring and review; Multi-asset class coverage.\n- Risk Management (/products/risk-management): We help identify, assess, and manage investment risks through robust, institutional-grade risk management frameworks. By monitoring market, credit, liquidity, and currency risks, we help protect your wealth and support more resilient long-term investment outcomes. Includes: Comprehensive risk assessment; Portfolio stress testing; Currency and market risk mitigation; Regulatory compliance oversight; Ongoing risk monitoring; Custom risk reporting.\n# Unit Trust funds\n- Equity Fund (/funds/equities): Invest in equities with a long-term approach to capital growth. Terms: minimum investment K100; minimum period 12 Months; High Risk; annual management fee 3.5%; initial fee 0%; withdrawal fee 0%; early withdrawal fee 5%; valued daily; income reinvested.\n- Fixed Income Fund (/funds/fixed-income): Build a portfolio focused on government securities, deposits and fixed income instruments. Terms: minimum investment K100; minimum period 3 Months; Low Risk; annual management fee 3.5%; initial fee 0%; withdrawal fee 0%; early withdrawal fee 5%; valued daily; income reinvested.\n- Listed Property Fund (/funds/property): Access in-country and global property exposure. Exiting the fund requires a buyer for your units. Terms: not published on this site, so refer to the team.\n- Multi Asset Fund (/funds/multi-asset): Diversify across equities, bonds and money market instruments. Terms: minimum investment K100; minimum period 6 Months; Moderate Risk; annual management fee 3.5%; initial fee 0%; withdrawal fee 0%; early withdrawal fee 5%; valued daily; income reinvested.\n- Education Fund (/funds/education): Plan ahead for your own education or your family’s learning journey. Terms: minimum investment K100; minimum period 12 Months; Low Risk; annual management fee 3.5%; initial fee 0%; withdrawal fee 0%; early withdrawal fee 5%; valued daily; income reinvested.\n- White Coat Fund (/funds/white-coat): An investment fund designed for medical personnel to build financial stability. Terms: not published on this site, so refer to the team.\n- Gratuity Fund (/funds/gratuity): Plan for gratuity obligations through a diversified investment portfolio. Terms: minimum investment K100; minimum period 12 Months; Low Risk; annual management fee 2.85%; initial fee 0%; withdrawal fee 0%; early withdrawal fee 0%; valued daily; income reinvested.\n# People\n- Chanda HJ Chileshe, CHAIRMAN\n- Namucana Musiwa, DIRECTOR\n- Banji Gideon Moono, DIRECTOR, CFA\n- Pathias Paupila, DIRECTOR\n- Andrew John Kangwa, INVESTMENT COMMITTEE MEMBER\n- Dionysius Makunka, CEO, CFA\n- Brian Chintu, CHIEF INVESTMENTS OFFICER\n- Marlon Nsofu, CHIEF SYSTEMS & DATA ANALYTICS OFFICER (CSDAO)\n- Izukanji Nachiza Mwanza, CFO, ACCA\n- Lewis Mwale, CHIEF PARTNERSHIPS OFFICER\n- Patrick Edward Zulu, CHIEF CREDIT OPERATIONS & FINTECH OFFICER\n# Branches\n- Head Office, Lusaka: Ground Floor, Gardenview Office Park, Plot 1146/15, Lagos Road, Rhodespark, P.O. Box 50655, Ridgeway. Phone +260 211 25 25 40\n- Kitwe Branch: Unit E, Second Floor, Building 2, ECL Business Park, Stand 7732, Freedom Avenue. Phone +260 950 85 36 41\n- Solwezi Branch: Plot No. 133, Independence Ave, First Floor, New Jaids Complex. Phone +260 95 337 8634\nMain phone: +260 211 25 25 40. Email: info@longhorn-associates.com. Client login: https://longsmart.longhorn-associates.com/web/login\n# Frequently asked questions\nQ: What is a unit trust?\nA: A unit trust is a collective investment scheme where money from many investors is pooled together and invested by a professional fund manager in approved assets such as treasury bills, bonds, fixed deposits, equities, and other permitted investments.\nQ: How does a unit trust work?\nA: Investors buy units in a fund. The value of those units changes based on the performance of the fund’s underlying investments. Returns may come from interest, dividends, capital gains, or growth in the unit price.\nQ: Who manages the fund?\nA: The fund is managed by Longhorn Associates Limited as the fund manager, in line with the investment mandate and applicable regulatory requirements.\nQ: Who regulates the unit trust funds?\nA: The unit trust funds are regulated by the Securities and Exchange Commission.\nQ: What is the minimum investment amount?\nA: The minimum investment amount depends on the specific fund. Each fund fact sheet shows the applicable minimum investment amount and minimum investment period.\nQ: Can I invest in more than one fund?\nA: Yes. An investor may invest in more than one fund depending on their investment objective, risk appetite, and investment horizon.\nQ: Can I make additional contributions?\nA: Yes. Investors may make additional contributions to their investment account, subject to the applicable fund rules and minimum top-up requirements where applicable.\nQ: Can I withdraw my money?\nA: Yes. Withdrawals are allowed subject to the fund’s terms, minimum investment period, liquidity rules, and any applicable withdrawal or early withdrawal fees.\nQ: Are returns guaranteed?\nA: Returns are generally not guaranteed unless specifically stated in the fund terms. The value of investments may rise or fall depending on market conditions and the performance of the underlying assets.\nQ: What does risk profile mean?\nA: Risk profile describes the level of investment risk associated with a fund. A low-risk fund focuses more on capital preservation, while a high-risk fund may have greater return potential but higher volatility.\nQ: What assets do the funds invest in?\nA: Funds may invest in asset types such as listed stocks, unlisted stocks, fixed term deposits, GRZ bonds, GRZ treasury bills, commercial paper, and corporate bonds, depending on the fund mandate.\nQ: Which bank account should I use for deposits?\nA: Use the official collection account listed under the relevant fund fact sheet. Always confirm the fund name, bank, branch, sort code, account name, and bank account number before making a payment.\nQ: Can I deposit into any listed collection account?\nA: Yes, provided the account is listed as an active collection account for the specific fund you are investing in.\nQ: What should I do after making a deposit?\nA: After making a deposit, submit proof of payment through the required onboarding or client service channel so that the payment can be matched to your investment account.\nQ: Why is KYC required?\nA: KYC is required to verify investor identity, comply with regulatory obligations, prevent fraud, and ensure that investment accounts are opened for legitimate clients.\nQ: What documents are required for onboarding?\nA: Required documents may include identification, proof of address, bank details, company documents for corporate clients, and any additional documents requested during the onboarding process.\nQ: Can minors invest?\nA: Yes, minors may invest through a parent, guardian, or legally authorized representative, depending on the applicable account opening requirements.\n# Pages on this site\n- Home: /. A proudly Zambian investment partner. Discover professionally managed funds, pension solutions and expert financial guidance.\n- About us: /about. Meet Longhorn Associates, a wholly Zambian-owned, SEC and PIA licensed investment management company.\n- Core values: /about/core-values. Integrity, performance, community and excellence guide our work at Longhorn Associates.\n- Governance: /about/governance. Learn about the regulatory oversight and tripartite governance of Longhorn Unit Trust funds.\n- Our team: /about/team. Meet the Board of Directors and management team guiding Longhorn Associates.\n- Careers: /careers. Current job openings at Longhorn Associates in Zambia. Read about each role and apply online.\n- Compare funds: /compare-funds. Compare the minimum investment, risk profile, holding period and fees of Longhorn Unit Trust funds.\n- Contact us: /contact. Speak with Longhorn Associates or visit our branches in Lusaka, Kitwe and Solwezi.\n- Documents: /documents. Download Longhorn Associates fund fact sheets, forms and guides.\n- Estimate your earnings: /estimate-your-earnings. Explore our Unit Trust funds with monthly, varying, lumpsum or hybrid deposit scenarios over 1–60 months.\n- Insights & knowledge: /insights. Build your investment knowledge with guidance and frequently asked questions from Longhorn Associates.\n- Investing with us: /investing-with-us. Your guide to starting an investment with Longhorn Associates, including account requirements and frequently asked questions.\n- Client services: /portal. Start an application, access an existing account or get help with your Longhorn client login.\n- Account help: /portal/account-help. Use the official account support page to reset your password or request first-time activation. You can also contact our team directly.\n- Existing client services: /portal/existing-client. Sign in to view your investment account, or use the official website to request an additional Unit Trust account.\n- New application: /portal/new-application. Complete the official Longhorn application for your chosen service. Your identity documents and account information are handled by the existing application service.\n- Our solutions: /products. Explore pension management, Unit Trusts, credit, stock broking, advisory and risk management.\n# Open jobs (people apply on the job's page)\nNo jobs are open at the moment.",
+ "paths": [
+  "/",
+  "/about",
+  "/about/core-values",
+  "/about/governance",
+  "/about/team",
+  "/careers",
+  "/compare-funds",
+  "/contact",
+  "/documents",
+  "/estimate-your-earnings",
+  "/insights",
+  "/investing-with-us",
+  "/portal",
+  "/portal/account-help",
+  "/portal/existing-client",
+  "/portal/new-application",
+  "/products",
+  "/products/pension-fund-management",
+  "/products/unit-trust-fund-management",
+  "/products/credit",
+  "/products/securities-stock-broking",
+  "/products/consultancy-advisory",
+  "/products/risk-management",
+  "/funds/equities",
+  "/funds/fixed-income",
+  "/funds/property",
+  "/funds/multi-asset",
+  "/funds/education",
+  "/funds/white-coat",
+  "/funds/gratuity"
+ ]
+}

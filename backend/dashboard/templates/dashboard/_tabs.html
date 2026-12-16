@@ -1,0 +1,1 @@
+<nav class="tabs" aria-label="Settings">{% for key, label in tabs %}<a href="{% url 'dashboard:settings' key %}"{% if key == tab %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>

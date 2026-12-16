@@ -1,0 +1,46 @@
+{% extends "dashboard/base.html" %}{% load ui humanize_lite %}
+{% block title %}Overview{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div><h1>{{ greeting }}, {{ user.first_name|default:user.username }}</h1><p>Here is how the website is doing.</p></div>
+  {% if user.can_edit %}<div class="actions">
+    <a class="button quiet" href="{% url 'dashboard:new' 'articles' %}">{% icon "newspaper" 18 %}Write an article</a>
+    {% if home_page %}<a class="button" href="{% url 'dashboard:page' home_page.pk %}">{% icon "file-pen-line" 18 %}Edit home page</a>{% endif %}
+  </div>{% endif %}
+</header>
+<div class="overview">
+  <section class="visits" aria-labelledby="visits-title">
+    <div class="visits-head">
+      <div><h2 id="visits-title">Page views, last 30 days</h2><strong>{{ visits.total|commas }}</strong>
+        {% if visits.change is not None %}<span class="change">{% if visits.change >= 0 %}{% icon "arrow-up" 15 %}{{ visits.change }}% more{% else %}{% icon "arrow-down" 15 %}{{ visits.change|cut:"-" }}% fewer{% endif %} than the 30 days before</span>{% endif %}</div>
+    </div>
+    {% if visits.total %}
+    <div class="chart" data-chart tabindex="0" role="group" aria-label="Daily page views. Use the left and right arrow keys to read each day.">
+      <svg viewBox="-44 -10 784 244" aria-hidden="true">
+        {% for t in visits.ticks %}<line class="grid" x1="0" x2="720" y1="{{ t.y|unlocalize }}" y2="{{ t.y|unlocalize }}"/><text x="-10" y="{{ t.y|unlocalize }}" dy="4" text-anchor="end">{{ t.label|commas }}</text>{% endfor %}
+        {% for d in visits.dates %}<text x="{{ d.x|unlocalize }}" y="226" text-anchor="{% if forloop.first %}start{% elif forloop.last %}end{% else %}middle{% endif %}">{{ d.date|date:"j M" }}</text>{% endfor %}
+        <polygon class="area" points="0,200 {{ visits.line }} 720,200"/><polyline class="line" points="{{ visits.line }}"/>
+        <circle class="dot" cx="{{ visits.last.x|unlocalize }}" cy="{{ visits.last.y|unlocalize }}" r="5"/>
+        <g class="hover" hidden><line y1="0" y2="200"/><circle r="5"/></g>
+      </svg>
+      <div class="tip" hidden aria-live="polite"></div>
+      <details class="data"><summary>Show as a table</summary><div class="table-scroll"><table><thead><tr><th>Day</th><th>Page views</th></tr></thead><tbody>{% for p in visits.points %}<tr data-x="{{ p.x|unlocalize }}" data-y="{{ p.y|unlocalize }}"><td>{{ p.date|date:"D j M" }}</td><td>{{ p.count|commas }}</td></tr>{% endfor %}</tbody></table></div></details>
+    </div>
+    {% else %}<div class="empty"><p><b>No visits counted yet.</b> Views appear here as people open the website. Nothing personal about them is stored.</p></div>{% endif %}
+  </section>
+  <section class="todo" aria-labelledby="todo-title">
+    <h2 id="todo-title">Needs your attention</h2>
+    {% for title, line, url, symbol in todo %}<a href="{{ url }}">{% icon symbol 20 %}<span><b>{{ title }}</b>{{ line }}</span></a>
+    {% empty %}<p class="all-done">{% icon "circle-check" 22 %}You're all caught up.</p>{% endfor %}
+  </section>
+  {% if user.can_edit %}
+  <section aria-labelledby="popular-title">
+    <h2 id="popular-title">Most viewed pages</h2>
+    {% if visits.popular %}<ol class="popular">{% for p in visits.popular %}<li><span>{{ p.name }}</span><b>{{ p.n|commas }}</b><svg viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><rect width="{{ p.width }}" height="4"/></svg></li>{% endfor %}</ol>{% else %}<p class="muted">Your most viewed pages will be listed here.</p>{% endif %}
+  </section>
+  <section aria-labelledby="latest-title">
+    <h2 id="latest-title">Latest changes</h2>
+    <ul class="log">{% for a in activity %}<li>{% include "dashboard/_activity.html" %}</li>{% empty %}<li class="muted">Changes made by your team will be listed here.</li>{% endfor %}</ul>
+  </section>{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}{% if item %}{{ item }}{% else %}Add {{ section.one }}{% endif %}{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'dashboard:list' key %}">{% icon "arrow-left" 17 %}{{ section.title }}</a>
+<header class="page-head"><div><h1>{% if item %}{{ item }}{% else %}Add {{ section.one }}{% endif %}</h1></div>
+  {% if public %}<div class="actions"><a class="button quiet" href="{{ public }}" target="_blank" rel="noopener">{% icon "external-link" 17 %}See it on the website</a></div>{% endif %}</header>
+<form method="post" class="edit-form" data-guard>{% csrf_token %}
+  {% if form.errors %}<p class="form-error" role="alert">Some details need attention before this can be saved.{% for e in form.non_field_errors %} {{ e }}{% endfor %}</p>{% endif %}
+  <div class="edit-main sheet">{% for field in form.main_fields %}{% include "dashboard/_field.html" %}{% endfor %}</div>
+  {% if form.side %}<div class="edit-side sheet">{% for field in form.side_fields %}{% include "dashboard/_field.html" %}{% endfor %}</div>{% endif %}
+  <datalist id="suggestions">{% for s in suggestions %}<option value="{{ s }}">{% endfor %}</datalist>
+  <div class="savebar"><button class="button">Save</button><a class="button quiet" href="{% url 'dashboard:list' key %}">Cancel</a>
+    {% if item and not section.keep %}<button class="button danger" form="delete" data-confirm="Delete {{ item }}? This can't be undone.">{% icon "trash-2" 17 %}Delete</button>{% endif %}
+    {% if item and key == "people" %}<button class="button quiet" form="reset" data-confirm="Give {{ item.display_name }} a new temporary password? Their current one stops working.">Reset password</button>{% endif %}</div>
+</form>
+{% if item and not section.keep %}<form id="delete" method="post" action="{% url 'dashboard:delete' key item.pk %}">{% csrf_token %}</form>{% endif %}
+{% if item and key == "people" %}<form id="reset" method="post" action="{% url 'dashboard:person-password' item.pk %}">{% csrf_token %}</form>{% endif %}
+{% endblock %}

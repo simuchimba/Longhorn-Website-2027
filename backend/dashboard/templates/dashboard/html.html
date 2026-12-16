@@ -1,0 +1,15 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{% block title %}Dashboard{% endblock %} | Longhorn</title>
+  <link rel="icon" href="{% static 'dashboard/favicon.png' %}">
+  <link rel="preload" href="{% static 'dashboard/fonts/dm-sans-latin-wght-normal.woff2' %}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{% static 'dashboard/app.css' %}">
+  {% if user.is_authenticated %}<meta name="csrf" content="{{ csrf_token }}">
+  <script src="{% static 'dashboard/dashboard.js' %}" defer></script>{% endif %}
+</head>
+<body class="{% block body_class %}{% endblock %}">{% block body %}{% endblock %}</body>
+</html>

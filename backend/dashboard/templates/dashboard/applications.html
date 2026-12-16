@@ -1,0 +1,15 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}Applications{% endblock %}
+{% block content %}
+<header class="page-head"><div><h1>Applications</h1><p>Drag someone to their next stage, or open them to read their CV.</p></div>
+  <div class="actions">{% if total %}<a class="button quiet" href="{% url 'dashboard:application-export' %}?job={{ job|urlencode }}&amp;q={{ query|urlencode }}">{% icon "download" 17 %}Download for Excel</a>{% endif %}<a class="button" href="{% url 'dashboard:list' 'jobs' %}">{% icon "briefcase-business" 18 %}Job openings</a></div></header>
+{% if any %}
+<form class="board-tools" role="search"><select name="job" aria-label="Job" data-submit><option value="">All jobs</option>{% for j in jobs %}<option value="{{ j.pk }}"{% if j.pk|stringformat:"d" == job %} selected{% endif %}>{{ j.title }}</option>{% endfor %}</select>
+  <div class="search">{% icon "search" 18 %}<input type="search" name="q" value="{{ query }}" placeholder="Search applicants" aria-label="Search applicants"></div><noscript><button class="button">Show</button></noscript></form>
+<div class="board" data-board tabindex="0" role="region" aria-label="Applicants by stage">
+{% for c in columns %}<section class="lane {{ c.value }}" data-stage="{{ c.value }}" aria-labelledby="lane-{{ c.value }}"><h2 id="lane-{{ c.value }}">{{ c.label }}<span>{{ c.count }}</span></h2>
+  <ul>{% for a in c.items %}<li><a class="person-card" draggable="true" data-url="{% url 'dashboard:application-stage' a.pk %}" href="{% url 'dashboard:application' a.pk %}"><b>{{ a.name }}</b>{% if not job %}<span>{{ a.job }}</span>{% endif %}{% if a.current_role %}<span>{{ a.current_role }}</span>{% endif %}<span class="foot"><time datetime="{{ a.created_at|date:'c' }}">{{ a.created_at|date:"j M Y" }}</time>{% if a.rating %}<span class="stars" aria-label="{{ a.rating }} out of 5">{% icon "star" 14 %}{{ a.rating }}</span>{% endif %}</span></a></li>{% endfor %}</ul>
+  {% if c.count > 100 %}<p class="muted">Showing the latest 100. Choose a job or search to see others.</p>{% endif %}</section>{% endfor %}
+</div>
+{% else %}<div class="empty sheet"><p><b>No applications yet.</b> When someone applies on the Careers page, they appear here.</p><a class="button" href="{% url 'dashboard:new' 'jobs' %}">Add a job</a></div>{% endif %}
+{% endblock %}

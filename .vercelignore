@@ -1,0 +1,15 @@
+# Never uploaded: the dashboard, its database details, CVs and any secrets.
+/backend
+.env
+.env.*
+/Claude outputs
+*.bat
+
+node_modules
+/.output
+/.vercel
+/.tanstack
+/.wrangler
+/.nitro
+/dist
+*.log

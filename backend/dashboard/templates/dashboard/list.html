@@ -1,0 +1,28 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}{{ section.title }}{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div><h1>{{ section.title }}</h1><p>{{ section.about }}</p></div>
+  <div class="actions">{% for k, label in section.parts %}<a class="button quiet" href="{% url 'dashboard:list' k %}">{{ label }}</a>{% endfor %}
+    <a class="button" href="{% url 'dashboard:new' key %}">{% icon "plus" 18 %}Add {{ section.one }}</a></div>
+</header>
+{% if section.search %}<form class="search" role="search">{% icon "search" 18 %}<input type="search" name="q" value="{{ query }}" placeholder="Search {{ section.title|lower }}" aria-label="Search {{ section.title|lower }}"></form>{% endif %}
+{% if sortable %}<p class="hint">Drag rows, or use the arrows, to change the order on the website.</p>{% endif %}
+<div class="rows"{% if sortable %} data-sort="{% url 'dashboard:order' key %}"{% endif %}>
+{% for name, rows in groups %}{% if name %}<h2>{{ name }}</h2>{% endif %}
+<ul class="sheet">{% for row in rows %}
+  <li data-id="{{ row.item.pk }}"{% if row.indent %} class="indent"{% endif %}{% if row.item.parent_id %} data-parent="{{ row.item.parent_id }}"{% endif %}>
+    {% if sortable %}<span class="grip" aria-hidden="true">{% icon "grip-vertical" 18 %}</span>{% endif %}
+    <a class="row-link" href="{% url 'dashboard:edit' key row.item.pk %}">
+      {% if row.image %}<img class="thumb{% if row.person %} person{% endif %}" src="{{ row.image.path }}" alt="" loading="lazy">
+      {% elif row.person %}<span class="thumb person">{% icon "user" 20 %}</span>
+      {% elif row.icon %}<span class="thumb">{% icon row.icon 20 %}</span>{% endif %}
+      <span class="row-text"><b>{{ row.title }}</b><span>{{ row.line|truncatechars:150 }}</span></span>
+    </a>
+    {% if row.link %}<a class="row-count" href="{{ row.link.0 }}">{{ row.link.1 }}</a>{% endif %}
+    {% if row.badge %}<span class="badge {{ row.badge.1 }}">{{ row.badge.0 }}</span>{% elif not row.shown %}<span class="badge quiet">{% icon "eye-off" 14 %}Hidden</span>{% endif %}
+    {% if sortable %}<span class="movers"><button type="button" data-move="-1" aria-label="Move {{ row.title }} up">{% icon "arrow-up" 17 %}</button><button type="button" data-move="1" aria-label="Move {{ row.title }} down">{% icon "arrow-down" 17 %}</button></span>{% endif %}
+  </li>{% endfor %}</ul>
+{% empty %}<div class="empty sheet">{% if query %}<p><b>Nothing matches “{{ query }}”.</b></p><a class="button quiet" href="?">Clear the search</a>{% else %}<p><b>Nothing here yet.</b> Add the first {{ section.one }} and it will appear on the website.</p><a class="button" href="{% url 'dashboard:new' key %}">Add {{ section.one }}</a>{% endif %}</div>{% endfor %}
+</div>
+{% endblock %}

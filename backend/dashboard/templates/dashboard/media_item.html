@@ -1,0 +1,13 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}{{ item }}{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'dashboard:media' %}">{% icon "arrow-left" 17 %}Media</a>
+<header class="page-head"><div><h1>{{ item }}</h1></div><div class="actions"><a class="button quiet" href="{{ item.path }}" target="_blank" rel="noopener">{% icon "external-link" 17 %}Open file</a></div></header>
+<form method="post" class="edit-form" data-guard>{% csrf_token %}
+  <div class="edit-main sheet">{% if item.kind == "image" %}<img class="media-full" src="{{ item.path }}" alt="{{ item.alt }}">{% else %}<span class="doc large">{% icon "file-text" 60 %}</span>{% endif %}</div>
+  <div class="edit-side sheet">{% for field in form %}{% include "dashboard/_field.html" %}{% endfor %}
+    <div class="facts">{% if item.width %}<p>{{ item.width }} by {{ item.height }} pixels</p>{% endif %}{% if item.size %}<p>{{ item.size|filesizeformat }}</p>{% endif %}
+    {% if usage %}<p><b>Used by</b></p><ul>{% for u in usage %}<li>{{ u }}</li>{% endfor %}</ul>{% else %}<p>Not used on the website yet.</p>{% endif %}</div></div>
+  <div class="savebar"><button class="button">Save</button>{% if not usage %}<button class="button danger" form="delete" data-confirm="Delete {{ item }}? This can't be undone.">{% icon "trash-2" 17 %}Delete</button>{% endif %}</div>
+</form><form id="delete" method="post" action="{% url 'dashboard:media-delete' item.pk %}">{% csrf_token %}</form>
+{% endblock %}

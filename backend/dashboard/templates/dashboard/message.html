@@ -1,0 +1,3 @@
+{% extends "dashboard/html.html" %}{% load ui static %}
+{% block title %}{{ title }}{% endblock %}{% block body_class %}gate{% endblock %}
+{% block body %}<div class="gate-art"></div><main class="gate-form"><span class="brand"><img class="logo" src="{% static 'dashboard/logo.png' %}" width="722" height="170" alt="Longhorn Associates"></span><h1>{{ title }}</h1><p class="muted">{{ text }}</p><a class="button" href="{% url 'dashboard:home' %}">Go to the overview</a></main>{% endblock %}

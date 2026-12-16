@@ -1,0 +1,1 @@
+{% load ui %}{% if messages %}<div class="messages" role="status">{% for m in messages %}<p class="message {{ m.level_tag }}{% if 'keep' in m.tags %} keep{% endif %}">{% if m.level_tag == "error" %}{% icon "circle-alert" 19 %}{% else %}{% icon "circle-check" 19 %}{% endif %}<span>{{ m }}</span></p>{% endfor %}</div>{% endif %}

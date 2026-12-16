@@ -1,0 +1,5 @@
+{% extends "dashboard/base.html" %}
+{% block title %}Activity{% endblock %}
+{% block content %}<header class="page-head"><div><h1>Activity</h1><p>Who changed what, newest first.</p></div></header>
+<ul class="log sheet">{% for a in items %}<li>{% include "dashboard/_activity.html" %}</li>{% empty %}<li class="muted">Nothing has been changed yet.</li>{% endfor %}</ul>
+{% include "dashboard/_pager.html" %}{% endblock %}

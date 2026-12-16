@@ -1,0 +1,28 @@
+{% extends "dashboard/html.html" %}{% load ui static %}
+{% block body %}
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="{% url 'dashboard:home' %}"><img class="logo" src="{% static 'dashboard/logo.png' %}" width="722" height="170" alt="Longhorn Associates"></a>
+  <button class="icon-button" data-nav-toggle aria-expanded="false" aria-controls="nav" aria-label="Open menu">{% icon "menu" 24 %}</button>
+</header>
+<div class="shell">
+  <aside class="nav" id="nav">
+    <a class="brand" href="{% url 'dashboard:home' %}"><img class="logo" src="{% static 'dashboard/logo.png' %}" width="722" height="170" alt="Longhorn Associates"></a>
+    <nav aria-label="Dashboard">
+      {% for name, items in nav %}<div class="nav-group">
+        {% if name %}<h2>{{ name }}</h2>{% endif %}
+        {% for item in items %}<a href="{{ item.url }}"{% if item.active %} aria-current="page"{% endif %}>{% icon item.icon 19 %}{{ item.label }}{% if item.new %}<b title="New">{{ item.new }}</b>{% endif %}</a>{% endfor %}
+      </div>{% endfor %}
+    </nav>
+    <div class="nav-foot">
+      <a href="{{ site_url }}" target="_blank" rel="noopener">{% icon "external-link" 18 %}View website</a>
+      <a href="{% url 'dashboard:profile' %}">{% icon "user" 18 %}{{ user.display_name }}</a>
+      <form method="post" action="{% url 'dashboard:logout' %}">{% csrf_token %}<button>{% icon "log-out" 18 %}Sign out</button></form>
+    </div>
+  </aside>
+  <main id="content">
+    {% include "dashboard/_messages.html" %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+{% endblock %}

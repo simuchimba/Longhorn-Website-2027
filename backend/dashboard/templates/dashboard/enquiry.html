@@ -1,0 +1,13 @@
+{% extends "dashboard/base.html" %}{% load ui %}
+{% block title %}{{ item.name }}{% endblock %}
+{% block content %}
+<a class="back" href="{% url 'dashboard:enquiries' %}">{% icon "arrow-left" 17 %}Enquiries</a>
+<header class="page-head"><div><h1>{{ item.name }}</h1><p>{{ item.created_at|date:"l j F Y, H:i" }}{% if item.topic %}, about {{ item.topic }}{% endif %}</p></div>
+  <div class="actions">{% if item.phone %}<a class="button quiet" href="tel:{{ item.phone|cut:' ' }}">{% icon "phone" 17 %}{{ item.phone }}</a>{% endif %}{% if item.email %}<a class="button" href="mailto:{{ item.email }}?subject=Your%20Longhorn%20enquiry">{% icon "mail" 17 %}Reply by email</a>{% endif %}</div></header>
+<form method="post" class="edit-form" data-guard>{% csrf_token %}
+  <div class="edit-main sheet"><div class="letter">{{ item.message|linebreaks }}</div>{% if item.email %}<p class="muted">{{ item.email }}</p>{% endif %}{% if item.page %}<p class="muted">Sent from {{ item.page }}</p>{% endif %}</div>
+  <div class="edit-side sheet">{% for field in form %}{% include "dashboard/_field.html" %}{% endfor %}</div>
+  <div class="savebar"><button class="button">Save</button>{% if user.is_site_admin %}<button class="button danger" form="delete" data-confirm="Delete this enquiry? This can't be undone.">{% icon "trash-2" 17 %}Delete</button>{% endif %}</div>
+</form>
+{% if user.is_site_admin %}<form id="delete" method="post" action="{% url 'dashboard:enquiry-delete' item.pk %}">{% csrf_token %}</form>{% endif %}
+{% endblock %}
